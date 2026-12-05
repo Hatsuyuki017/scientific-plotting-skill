@@ -1,0 +1,1148 @@
+{
+ "figure_id": "titanic_corr_matrix",
+ "created_utc": "2026-12-05T08:40:59Z",
+ "standard": "Krill workspace FIGURE_STANDARD.md (2026-10-10), generalised",
+ "pubfig_version": "1.0.0",
+ "module_sha256": "9875535423a02d69102f98bdcdf58f3209d57ef7b5014be25c227cfc2cf69f25",
+ "backend_chain": "matplotlib PGF backend -> one PGF source -> xelatex (pgfsys-xetex) + xdvipdfmx -> PDF; xelatex (pgfsys-dvisvgm) + dvisvgm --font-format=woff2 -> SVG; PyMuPDF raster of PDF -> PNG/TIFF",
+ "tools": {
+  "engine": "XeTeX 3.141592653-2.6-0.999995 (TeX Live 2023/Debian)",
+  "xdvipdfmx": "This is xdvipdfmx Version 20220710 by the DVIPDFMx project team,",
+  "dvisvgm": "dvisvgm 3.2.1",
+  "matplotlib": "3.11.2",
+  "pymupdf": "2.2",
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39"
+ },
+ "fonts": {
+  "text": "TeX Gyre Heros (Helvetica clone)",
+  "text_files_or_names": {
+   "regular": "texgyreheros-regular.otf",
+   "italic": "texgyreheros-italic.otf",
+   "bold": "texgyreheros-bold.otf",
+   "bolditalic": "texgyreheros-bolditalic.otf"
+  },
+  "math_operators": "Fira Math (FiraMath-Regular.otf)",
+  "degree_ring": "math font's own U+2218",
+  "digits_latin_in_math": "TeX Gyre Heros (Helvetica clone)",
+  "greek_in_math": "TeX Gyre Heros (Helvetica clone)",
+  "fallback_used": true,
+  "notes": "ssty optical variants disabled; math script sizes clamped to >= 5 pt; primes set without extra raise"
+ },
+ "font_probes": [
+  {
+   "math": "Fira Math",
+   "ok": true
+  },
+  {
+   "text": "Arial",
+   "greek_from_text": true,
+   "ok": false
+  },
+  {
+   "text": "Arial",
+   "greek_from_text": false,
+   "ok": false
+  },
+  {
+   "text": "Helvetica",
+   "greek_from_text": true,
+   "ok": false
+  },
+  {
+   "text": "Helvetica",
+   "greek_from_text": false,
+   "ok": false
+  },
+  {
+   "text": "TeX Gyre Heros (Helvetica clone)",
+   "greek_from_text": true,
+   "ok": true
+  }
+ ],
+ "preamble": "\\usepackage{fontspec}\n\\setmainfont{texgyreheros-regular.otf}[ItalicFont={texgyreheros-italic.otf},BoldFont={texgyreheros-bold.otf},BoldItalicFont={texgyreheros-bolditalic.otf}]\n\\setsansfont{texgyreheros-regular.otf}[ItalicFont={texgyreheros-italic.otf},BoldFont={texgyreheros-bold.otf},BoldItalicFont={texgyreheros-bolditalic.otf}]\n\\renewcommand{\\familydefault}{\\sfdefault}\n\\usepackage[warnings-off={mathtools-colon,mathtools-overbracket}]{unicode-math}\n\\setmathfont{FiraMath-Regular.otf}[script-features={},sscript-features={}]\n\\setmathfont{texgyreheros-regular.otf}[range={up/num,up/Latin,up/latin,up/Greek,up/greek}]\n\\setmathfont{texgyreheros-italic.otf}[range={it/Latin,it/latin,it/Greek,it/greek}]\n\\setmathfont{texgyreheros-bold.otf}[range={bfup/num,bfup/Latin,bfup/latin}]\n\\setmathrm{texgyreheros-regular.otf}[ItalicFont={texgyreheros-italic.otf},BoldFont={texgyreheros-bold.otf}]\n\\providecommand{\\mathdefault}[1]{#1}\n\\makeatletter\n\\gdef\\calculate@math@sizes{%\n  \\dimen@\\f@size\\p@\n  \\@tempdimb\\defaultscriptratio\\dimen@\n  \\ifdim\\@tempdimb<5\\p@ \\@tempdimb5\\p@\\fi\n  \\dimen@\\defaultscriptscriptratio\\dimen@\n  \\ifdim\\dimen@<5\\p@ \\dimen@5\\p@\\fi\n  \\expandafter\\xdef\\csname S@\\f@size\\endcsname{%\n    \\gdef\\noexpand\\tf@size{\\f@size}%\n    \\gdef\\noexpand\\sf@size{\\strip@pt\\@tempdimb}%\n    \\gdef\\noexpand\\ssf@size{\\strip@pt\\dimen@}%\n    \\noexpand\\math@fontstrue}}\n\\makeatother\n\\ExplSyntaxOn\n\\cs_gset:Nn \\__um_superscript:n { #1 }\n\\ExplSyntaxOff",
+ "figsize_mm": [
+  183.0,
+  153.1
+ ],
+ "pdf_page_mm": [
+  183.0,
+  153.1
+ ],
+ "raster_px": [
+  4323,
+  3617
+ ],
+ "raster_dpi": 600,
+ "text_objects": [
+  {
+   "text": "\\textbf{a}",
+   "fontsize": 9.0
+  },
+  {
+   "text": "Travelling alone",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Passenger class",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Embarked Queenstown",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Embarked Southampton",
+   "fontsize": 7.0
+  },
+  {
+   "text": "\\textbf{Survived}",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Female",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Child (age $< 16$)",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Fare",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Ticket group size",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Parents or children",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Siblings or spouses",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Family size",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Embarked Cherbourg",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Cabin recorded",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Age",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Travelling alone",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Passenger class",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Embarked Queenstown",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Embarked Southampton",
+   "fontsize": 7.0
+  },
+  {
+   "text": "\\textbf{Survived}",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Female",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Child (age $< 16$)",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Fare",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Ticket group size",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Parents or children",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Siblings or spouses",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Family size",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Embarked Cherbourg",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Cabin recorded",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Age",
+   "fontsize": 7.0
+  },
+  {
+   "text": "\\textbf{b}",
+   "fontsize": 9.0
+  },
+  {
+   "text": "Spearman $\\rho$ with survival",
+   "fontsize": 7.5
+  },
+  {
+   "text": "$\\mathdefault{-1.0}$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$\\mathdefault{-0.5}$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$\\mathdefault{0.0}$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$\\mathdefault{0.5}$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$\\mathdefault{1.0}$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Pairwise complete $n$ (passengers)",
+   "fontsize": 7.5
+  },
+  {
+   "text": "$\\mathdefault{0}$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$\\mathdefault{200}$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$\\mathdefault{400}$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$\\mathdefault{600}$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$\\mathdefault{800}$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "\\vphantom{0}\\textendash{}",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$0.12$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$0.21$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$0.05$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$0.01$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$0.12$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$-0.03$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$0.08$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$0.13$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$-0.00$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$0.21$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$0.08$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$-0.17$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$0.07$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$0.01$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$0.05$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$0.13$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$0.07$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$-0.06$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$-0.00$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$0.01$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$-0.00$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$0.01$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$-0.00$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$-0.48$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "\\textbf{c}",
+   "fontsize": 9.0
+  },
+  {
+   "text": "Outcome",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Socio-economic",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Demographic",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Family",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Embarkation",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Outcome",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Socio-economic",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Demographic",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Family",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Embarkation",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Spearman $\\rho$",
+   "fontsize": 7.5
+  },
+  {
+   "text": "$\\mathdefault{-1.0}$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$\\mathdefault{-0.5}$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$\\mathdefault{0.0}$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$\\mathdefault{0.5}$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$\\mathdefault{1.0}$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Spearman $\\rho$ with survival",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Pairwise complete $n$ (passengers)",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Group mean $|\\rho| \\geq 0.3$",
+   "fontsize": 7.0
+  }
+ ],
+ "text_audit": [],
+ "layout_check": {
+  "n_text": 89,
+  "overlaps": [],
+  "outside_canvas": []
+ },
+ "files": {
+  "pdf": {
+   "path": "titanic_templates/titanic_corr_matrix/titanic_corr_matrix.pdf",
+   "sha256": "9fd300b0a6ab3e86e10d9220c54c4b30145d4db20c3d3eb3fa35d9745e54f71b"
+  },
+  "svg": {
+   "path": "titanic_templates/titanic_corr_matrix/titanic_corr_matrix.svg",
+   "sha256": "92f6cec4dd5744d4400118b04e04ed2498a2e1a95dd770d7315bfcb1927bf012"
+  },
+  "png": {
+   "path": "titanic_templates/titanic_corr_matrix/titanic_corr_matrix.png",
+   "sha256": "1d7762f249dff135b18c5ab15b6c8cc913e22376317bb6524513b9bd0cf8a12e"
+  },
+  "tiff": {
+   "path": "titanic_templates/titanic_corr_matrix/titanic_corr_matrix.tiff",
+   "sha256": "a21edbbac548ea1607fbca1d236127dd278ecd90dc478c48118fd733f78787e8"
+  }
+ },
+ "caption_sha256": "6046f24f32795314cd3a4cf17e486464c355d94fd101f22dcac7334a5fba6b09",
+ "commands": [
+  {
+   "cmd": [
+    "xelatex",
+    "-no-pdf",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "titanic_corr_matrix_pdf.tex"
+   ],
+   "returncode": 0,
+   "stdout_tail": "guage 'Default'.\n\n\nPackage fontspec Warning: Font \"texgyreheros-bold\" does not contain requested\n(fontspec)                Script \"Math\".\n\n\nPackage fontspec Warning: OpenType feature 'Style=MathScript' (ssty) not\n(fontspec)                available for font 'texgyreheros-bold' with script\n(fontspec)                'CustomDefault' and language 'Default'.\n\n\nPackage fontspec Warning: OpenType feature 'Style=MathScriptScript' (ssty) not\n(fontspec)                available for font 'texgyreheros-bold' with script\n(fontspec)                'CustomDefault' and language 'Default'.\n\n(./titanic_corr_matrix_pdf.aux) (./titanic_corr_matrix.pgf) [1]\n(./titanic_corr_matrix_pdf.aux) )\nOutput written on titanic_corr_matrix_pdf.xdv (1 page, 421580 bytes).\nTranscript written on titanic_corr_matrix_pdf.log.\n",
+   "stderr_tail": ""
+  },
+  {
+   "cmd": [
+    "xdvipdfmx",
+    "-q",
+    "-o",
+    "titanic_corr_matrix.pdf",
+    "titanic_corr_matrix_pdf.xdv"
+   ],
+   "returncode": 0,
+   "stdout_tail": "",
+   "stderr_tail": ""
+  },
+  {
+   "cmd": [
+    "xelatex",
+    "-no-pdf",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "titanic_corr_matrix_svg.tex"
+   ],
+   "returncode": 0,
+   "stdout_tail": "Default'.\n\n\nPackage fontspec Warning: Font \"texgyreheros-bold\" does not contain requested\n(fontspec)                Script \"Math\".\n\n\nPackage fontspec Warning: OpenType feature 'Style=MathScript' (ssty) not\n(fontspec)                available for font 'texgyreheros-bold' with script\n(fontspec)                'CustomDefault' and language 'Default'.\n\n\nPackage fontspec Warning: OpenType feature 'Style=MathScriptScript' (ssty) not\n(fontspec)                available for font 'texgyreheros-bold' with script\n(fontspec)                'CustomDefault' and language 'Default'.\n\n(./titanic_corr_matrix_svg.aux) (./titanic_corr_matrix_svgsrc.pgf) [1]\n(./titanic_corr_matrix_svg.aux) )\nOutput written on titanic_corr_matrix_svg.xdv (1 page, 664632 bytes).\nTranscript written on titanic_corr_matrix_svg.log.\n",
+   "stderr_tail": ""
+  },
+  {
+   "cmd": [
+    "dvisvgm",
+    "--font-format=woff2",
+    "--exact-bbox",
+    "--bbox=papersize",
+    "-o",
+    "titanic_corr_matrix.svg",
+    "titanic_corr_matrix_svg.xdv"
+   ],
+   "returncode": 0,
+   "stdout_tail": "",
+   "stderr_tail": "pre-processing DVI file (format version 7)\nprocessing page 1\n  graphic size: 520.68562pt x 435.60936pt (183.000066mm x 153.09918mm)\nCompressed 812 to 549.\nCompressed 786 to 470.\nCompressed 1356 to 956.\nCompressed 3800 to 2649.\n  output written to titanic_corr_matrix.svg\n1 of 1 page converted in 0.13762 seconds\n"
+  }
+ ],
+ "template": "tpl_corrmatrix (Cor-Mat-Clus)",
+ "geometry": {
+  "H": 153.1,
+  "cell_mm": 5.0,
+  "matrix_mm": 75.0,
+  "bar_panel_mm": [
+   108.63,
+   72.37
+  ],
+  "bubble_area_scale": 0.69443,
+  "fs_pt": 7.0,
+  "inset_cell_mm": [
+   7.4,
+   3.8
+  ]
+ },
+ "tables": {
+  "rho": {
+   "alone": {
+    "alone": 1.0,
+    "Pclass": 0.135896,
+    "emb_Q": 0.087099,
+    "emb_S": 0.027982,
+    "Survived": -0.203367,
+    "female": -0.303646,
+    "child": -0.361136,
+    "Fare": -0.531472,
+    "ticket_group": -0.603672,
+    "Parch": -0.683719,
+    "SibSp": -0.828215,
+    "family": -0.963624,
+    "emb_C": -0.094513,
+    "cabin": -0.158029,
+    "Age": 0.167293
+   },
+   "Pclass": {
+    "alone": 0.135896,
+    "Pclass": 1.0,
+    "emb_Q": 0.229391,
+    "emb_S": 0.050948,
+    "Survived": -0.339668,
+    "female": -0.135775,
+    "child": 0.166529,
+    "Fare": -0.688032,
+    "ticket_group": -0.162688,
+    "Parch": -0.022801,
+    "SibSp": -0.043019,
+    "family": -0.075698,
+    "emb_C": -0.222955,
+    "cabin": -0.683291,
+    "Age": -0.361666
+   },
+   "emb_Q": {
+    "alone": 0.087099,
+    "Pclass": 0.229391,
+    "emb_Q": 1.0,
+    "emb_S": -0.499261,
+    "Survived": 0.004536,
+    "female": 0.075217,
+    "child": 0.039088,
+    "Fare": -0.23182,
+    "ticket_group": -0.092602,
+    "Parch": -0.099681,
+    "SibSp": -0.049016,
+    "family": -0.08309,
+    "emb_C": -0.148646,
+    "cabin": -0.128805,
+    "Age": -0.033567
+   },
+   "emb_S": {
+    "alone": 0.027982,
+    "Pclass": 0.050948,
+    "emb_Q": -0.499261,
+    "emb_S": 1.0,
+    "Survived": -0.151777,
+    "female": -0.121405,
+    "child": -0.048254,
+    "Fare": -0.034455,
+    "ticket_group": -0.004498,
+    "Parch": 0.043031,
+    "SibSp": 0.019095,
+    "family": 0.007836,
+    "emb_C": -0.782613,
+    "cabin": -0.104121,
+    "Age": -0.010495
+   },
+   "Survived": {
+    "alone": -0.203367,
+    "Pclass": -0.339668,
+    "emb_Q": 0.004536,
+    "emb_S": -0.151777,
+    "Survived": 1.0,
+    "female": 0.543351,
+    "child": 0.136028,
+    "Fare": 0.323736,
+    "ticket_group": 0.181459,
+    "Parch": 0.138266,
+    "SibSp": 0.088879,
+    "family": 0.165463,
+    "emb_C": 0.169966,
+    "cabin": 0.316912,
+    "Age": -0.052565
+   },
+   "female": {
+    "alone": -0.303646,
+    "Pclass": -0.135775,
+    "emb_Q": 0.075217,
+    "emb_S": -0.121405,
+    "Survived": 0.543351,
+    "female": 1.0,
+    "child": 0.114868,
+    "Fare": 0.259593,
+    "ticket_group": 0.261473,
+    "Parch": 0.254512,
+    "SibSp": 0.195204,
+    "family": 0.292035,
+    "emb_C": 0.08452,
+    "cabin": 0.140391,
+    "Age": -0.08333
+   },
+   "child": {
+    "alone": -0.361136,
+    "Pclass": 0.166529,
+    "emb_Q": 0.039088,
+    "emb_S": -0.048254,
+    "Survived": 0.136028,
+    "female": 0.114868,
+    "child": 1.0,
+    "Fare": 0.139222,
+    "ticket_group": 0.394044,
+    "Parch": 0.480115,
+    "SibSp": 0.351001,
+    "family": 0.448555,
+    "emb_C": 0.032236,
+    "cabin": -0.084827,
+    "Age": -0.555328
+   },
+   "Fare": {
+    "alone": -0.531472,
+    "Pclass": -0.688032,
+    "emb_Q": -0.23182,
+    "emb_S": -0.034455,
+    "Survived": 0.323736,
+    "female": 0.259593,
+    "child": 0.139222,
+    "Fare": 1.0,
+    "ticket_group": 0.627871,
+    "Parch": 0.410074,
+    "SibSp": 0.447113,
+    "family": 0.528907,
+    "emb_C": 0.205877,
+    "cabin": 0.5393,
+    "Age": 0.135051
+   },
+   "ticket_group": {
+    "alone": -0.603672,
+    "Pclass": -0.162688,
+    "emb_Q": -0.092602,
+    "emb_S": -0.004498,
+    "Survived": 0.181459,
+    "female": 0.261473,
+    "child": 0.394044,
+    "Fare": 0.627871,
+    "ticket_group": 1.0,
+    "Parch": 0.585971,
+    "SibSp": 0.561062,
+    "family": 0.661811,
+    "emb_C": 0.071664,
+    "cabin": 0.161583,
+    "Age": -0.186293
+   },
+   "Parch": {
+    "alone": -0.683719,
+    "Pclass": -0.022801,
+    "emb_Q": -0.099681,
+    "emb_S": 0.043031,
+    "Survived": 0.138266,
+    "female": 0.254512,
+    "child": 0.480115,
+    "Fare": 0.410074,
+    "ticket_group": 0.585971,
+    "Parch": 1.0,
+    "SibSp": 0.450014,
+    "family": 0.801224,
+    "emb_C": 0.022505,
+    "cabin": 0.080353,
+    "Age": -0.254212
+   },
+   "SibSp": {
+    "alone": -0.828215,
+    "Pclass": -0.043019,
+    "emb_Q": -0.049016,
+    "emb_S": 0.019095,
+    "Survived": 0.088879,
+    "female": 0.195204,
+    "child": 0.351001,
+    "Fare": 0.447113,
+    "ticket_group": 0.561062,
+    "Parch": 0.450014,
+    "SibSp": 1.0,
+    "family": 0.849165,
+    "emb_C": 0.013423,
+    "cabin": 0.052421,
+    "Age": -0.182061
+   },
+   "family": {
+    "alone": -0.963624,
+    "Pclass": -0.075698,
+    "emb_Q": -0.08309,
+    "emb_S": 0.007836,
+    "Survived": 0.165463,
+    "female": 0.292035,
+    "child": 0.448555,
+    "Fare": 0.528907,
+    "ticket_group": 0.661811,
+    "Parch": 0.801224,
+    "SibSp": 0.849165,
+    "family": 1.0,
+    "emb_C": 0.050753,
+    "cabin": 0.109296,
+    "Age": -0.228168
+   },
+   "emb_C": {
+    "alone": -0.094513,
+    "Pclass": -0.222955,
+    "emb_Q": -0.148646,
+    "emb_S": -0.782613,
+    "Survived": 0.169966,
+    "female": 0.08452,
+    "child": 0.032236,
+    "Fare": 0.205877,
+    "ticket_group": 0.071664,
+    "Parch": 0.022505,
+    "SibSp": 0.013423,
+    "family": 0.050753,
+    "emb_C": 1.0,
+    "cabin": 0.211375,
+    "Age": 0.028177
+   },
+   "cabin": {
+    "alone": -0.158029,
+    "Pclass": -0.683291,
+    "emb_Q": -0.128805,
+    "emb_S": -0.104121,
+    "Survived": 0.316912,
+    "female": 0.140391,
+    "child": -0.084827,
+    "Fare": 0.5393,
+    "ticket_group": 0.161583,
+    "Parch": 0.080353,
+    "SibSp": 0.052421,
+    "family": 0.109296,
+    "emb_C": 0.211375,
+    "cabin": 1.0,
+    "Age": 0.247209
+   },
+   "Age": {
+    "alone": 0.167293,
+    "Pclass": -0.361666,
+    "emb_Q": -0.033567,
+    "emb_S": -0.010495,
+    "Survived": -0.052565,
+    "female": -0.08333,
+    "child": -0.555328,
+    "Fare": 0.135051,
+    "ticket_group": -0.186293,
+    "Parch": -0.254212,
+    "SibSp": -0.182061,
+    "family": -0.228168,
+    "emb_C": 0.028177,
+    "cabin": 0.247209,
+    "Age": 1.0
+   }
+  },
+  "n": {
+   "alone": {
+    "alone": 891,
+    "Pclass": 891,
+    "emb_Q": 889,
+    "emb_S": 889,
+    "Survived": 891,
+    "female": 891,
+    "child": 714,
+    "Fare": 891,
+    "ticket_group": 891,
+    "Parch": 891,
+    "SibSp": 891,
+    "family": 891,
+    "emb_C": 889,
+    "cabin": 891,
+    "Age": 714
+   },
+   "Pclass": {
+    "alone": 891,
+    "Pclass": 891,
+    "emb_Q": 889,
+    "emb_S": 889,
+    "Survived": 891,
+    "female": 891,
+    "child": 714,
+    "Fare": 891,
+    "ticket_group": 891,
+    "Parch": 891,
+    "SibSp": 891,
+    "family": 891,
+    "emb_C": 889,
+    "cabin": 891,
+    "Age": 714
+   },
+   "emb_Q": {
+    "alone": 889,
+    "Pclass": 889,
+    "emb_Q": 889,
+    "emb_S": 889,
+    "Survived": 889,
+    "female": 889,
+    "child": 712,
+    "Fare": 889,
+    "ticket_group": 889,
+    "Parch": 889,
+    "SibSp": 889,
+    "family": 889,
+    "emb_C": 889,
+    "cabin": 889,
+    "Age": 712
+   },
+   "emb_S": {
+    "alone": 889,
+    "Pclass": 889,
+    "emb_Q": 889,
+    "emb_S": 889,
+    "Survived": 889,
+    "female": 889,
+    "child": 712,
+    "Fare": 889,
+    "ticket_group": 889,
+    "Parch": 889,
+    "SibSp": 889,
+    "family": 889,
+    "emb_C": 889,
+    "cabin": 889,
+    "Age": 712
+   },
+   "Survived": {
+    "alone": 891,
+    "Pclass": 891,
+    "emb_Q": 889,
+    "emb_S": 889,
+    "Survived": 891,
+    "female": 891,
+    "child": 714,
+    "Fare": 891,
+    "ticket_group": 891,
+    "Parch": 891,
+    "SibSp": 891,
+    "family": 891,
+    "emb_C": 889,
+    "cabin": 891,
+    "Age": 714
+   },
+   "female": {
+    "alone": 891,
+    "Pclass": 891,
+    "emb_Q": 889,
+    "emb_S": 889,
+    "Survived": 891,
+    "female": 891,
+    "child": 714,
+    "Fare": 891,
+    "ticket_group": 891,
+    "Parch": 891,
+    "SibSp": 891,
+    "family": 891,
+    "emb_C": 889,
+    "cabin": 891,
+    "Age": 714
+   },
+   "child": {
+    "alone": 714,
+    "Pclass": 714,
+    "emb_Q": 712,
+    "emb_S": 712,
+    "Survived": 714,
+    "female": 714,
+    "child": 714,
+    "Fare": 714,
+    "ticket_group": 714,
+    "Parch": 714,
+    "SibSp": 714,
+    "family": 714,
+    "emb_C": 712,
+    "cabin": 714,
+    "Age": 714
+   },
+   "Fare": {
+    "alone": 891,
+    "Pclass": 891,
+    "emb_Q": 889,
+    "emb_S": 889,
+    "Survived": 891,
+    "female": 891,
+    "child": 714,
+    "Fare": 891,
+    "ticket_group": 891,
+    "Parch": 891,
+    "SibSp": 891,
+    "family": 891,
+    "emb_C": 889,
+    "cabin": 891,
+    "Age": 714
+   },
+   "ticket_group": {
+    "alone": 891,
+    "Pclass": 891,
+    "emb_Q": 889,
+    "emb_S": 889,
+    "Survived": 891,
+    "female": 891,
+    "child": 714,
+    "Fare": 891,
+    "ticket_group": 891,
+    "Parch": 891,
+    "SibSp": 891,
+    "family": 891,
+    "emb_C": 889,
+    "cabin": 891,
+    "Age": 714
+   },
+   "Parch": {
+    "alone": 891,
+    "Pclass": 891,
+    "emb_Q": 889,
+    "emb_S": 889,
+    "Survived": 891,
+    "female": 891,
+    "child": 714,
+    "Fare": 891,
+    "ticket_group": 891,
+    "Parch": 891,
+    "SibSp": 891,
+    "family": 891,
+    "emb_C": 889,
+    "cabin": 891,
+    "Age": 714
+   },
+   "SibSp": {
+    "alone": 891,
+    "Pclass": 891,
+    "emb_Q": 889,
+    "emb_S": 889,
+    "Survived": 891,
+    "female": 891,
+    "child": 714,
+    "Fare": 891,
+    "ticket_group": 891,
+    "Parch": 891,
+    "SibSp": 891,
+    "family": 891,
+    "emb_C": 889,
+    "cabin": 891,
+    "Age": 714
+   },
+   "family": {
+    "alone": 891,
+    "Pclass": 891,
+    "emb_Q": 889,
+    "emb_S": 889,
+    "Survived": 891,
+    "female": 891,
+    "child": 714,
+    "Fare": 891,
+    "ticket_group": 891,
+    "Parch": 891,
+    "SibSp": 891,
+    "family": 891,
+    "emb_C": 889,
+    "cabin": 891,
+    "Age": 714
+   },
+   "emb_C": {
+    "alone": 889,
+    "Pclass": 889,
+    "emb_Q": 889,
+    "emb_S": 889,
+    "Survived": 889,
+    "female": 889,
+    "child": 712,
+    "Fare": 889,
+    "ticket_group": 889,
+    "Parch": 889,
+    "SibSp": 889,
+    "family": 889,
+    "emb_C": 889,
+    "cabin": 889,
+    "Age": 712
+   },
+   "cabin": {
+    "alone": 891,
+    "Pclass": 891,
+    "emb_Q": 889,
+    "emb_S": 889,
+    "Survived": 891,
+    "female": 891,
+    "child": 714,
+    "Fare": 891,
+    "ticket_group": 891,
+    "Parch": 891,
+    "SibSp": 891,
+    "family": 891,
+    "emb_C": 889,
+    "cabin": 891,
+    "Age": 714
+   },
+   "Age": {
+    "alone": 714,
+    "Pclass": 714,
+    "emb_Q": 712,
+    "emb_S": 712,
+    "Survived": 714,
+    "female": 714,
+    "child": 714,
+    "Fare": 714,
+    "ticket_group": 714,
+    "Parch": 714,
+    "SibSp": 714,
+    "family": 714,
+    "emb_C": 712,
+    "cabin": 714,
+    "Age": 714
+   }
+  },
+  "group_means": {
+   "Outcome": {
+    "Outcome": NaN,
+    "Socio-economic": 0.12061,
+    "Demographic": 0.208938,
+    "Family": 0.04731,
+    "Embarkation": 0.007575
+   },
+   "Socio-economic": {
+    "Outcome": 0.12061,
+    "Socio-economic": -0.034209,
+    "Demographic": 0.081246,
+    "Family": 0.133638,
+    "Embarkation": -0.004167
+   },
+   "Demographic": {
+    "Outcome": 0.208938,
+    "Socio-economic": 0.081246,
+    "Demographic": -0.174597,
+    "Family": 0.071624,
+    "Embarkation": 0.005057
+   },
+   "Family": {
+    "Outcome": 0.04731,
+    "Socio-economic": 0.133638,
+    "Demographic": 0.071624,
+    "Family": -0.062526,
+    "Embarkation": -0.004548
+   },
+   "Embarkation": {
+    "Outcome": 0.007575,
+    "Socio-economic": -0.004167,
+    "Demographic": 0.005057,
+    "Family": -0.004548,
+    "Embarkation": -0.47684
+   }
+  },
+  "target": {
+   "rho": {
+    "Pclass": -0.339668,
+    "Fare": 0.323736,
+    "cabin": 0.316912,
+    "ticket_group": 0.181459,
+    "female": 0.543351,
+    "Age": -0.052565,
+    "child": 0.136028,
+    "SibSp": 0.088879,
+    "Parch": 0.138266,
+    "family": 0.165463,
+    "alone": -0.203367,
+    "emb_C": 0.169966,
+    "emb_Q": 0.004536,
+    "emb_S": -0.151777
+   },
+   "q": {
+    "Pclass": 0.0,
+    "Fare": 0.0,
+    "cabin": 0.0,
+    "ticket_group": 0.0,
+    "female": 0.0,
+    "Age": 0.172942,
+    "child": 0.00034,
+    "SibSp": 0.009265,
+    "Parch": 4.8e-05,
+    "family": 1e-06,
+    "alone": 0.0,
+    "emb_C": 1e-06,
+    "emb_Q": 0.892574,
+    "emb_S": 9e-06
+   },
+   "n": {
+    "Pclass": 891,
+    "Fare": 891,
+    "cabin": 891,
+    "ticket_group": 891,
+    "female": 891,
+    "Age": 714,
+    "child": 714,
+    "SibSp": 891,
+    "Parch": 891,
+    "family": 891,
+    "alone": 891,
+    "emb_C": 889,
+    "emb_Q": 889,
+    "emb_S": 889
+   }
+  }
+ },
+ "cluster_order": [
+  "alone",
+  "Pclass",
+  "emb_Q",
+  "emb_S",
+  "Survived",
+  "female",
+  "child",
+  "Fare",
+  "ticket_group",
+  "Parch",
+  "SibSp",
+  "family",
+  "emb_C",
+  "cabin",
+  "Age"
+ ]
+}

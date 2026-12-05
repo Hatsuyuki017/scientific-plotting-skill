@@ -1,0 +1,635 @@
+{
+ "figure_id": "titanic_violin_bootstrap",
+ "created_utc": "2026-12-05T08:38:45Z",
+ "standard": "Krill workspace FIGURE_STANDARD.md (2026-10-10), generalised",
+ "pubfig_version": "1.0.0",
+ "backend_chain": "TikZ source -> xelatex (pgfsys-xetex) + xdvipdfmx -> PDF; xelatex (pgfsys-dvisvgm) + dvisvgm --font-format=woff2 -> SVG; PyMuPDF raster of PDF -> PNG/TIFF",
+ "tools": {
+  "engine": "XeTeX 3.141592653-2.6-0.999995 (TeX Live 2023/Debian)",
+  "xdvipdfmx": "This is xdvipdfmx Version 20220710 by the DVIPDFMx project team,",
+  "dvisvgm": "dvisvgm 3.2.1",
+  "matplotlib": "3.11.2",
+  "pymupdf": "2.2",
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39"
+ },
+ "fonts": {
+  "text": "TeX Gyre Heros (Helvetica clone)",
+  "text_files_or_names": {
+   "regular": "texgyreheros-regular.otf",
+   "italic": "texgyreheros-italic.otf",
+   "bold": "texgyreheros-bold.otf",
+   "bolditalic": "texgyreheros-bolditalic.otf"
+  },
+  "math_operators": "Fira Math (FiraMath-Regular.otf)",
+  "degree_ring": "math font's own U+2218",
+  "digits_latin_in_math": "TeX Gyre Heros (Helvetica clone)",
+  "greek_in_math": "TeX Gyre Heros (Helvetica clone)",
+  "fallback_used": true,
+  "notes": "ssty optical variants disabled; math script sizes clamped to >= 5 pt; primes set without extra raise"
+ },
+ "preamble": "\\usepackage{fontspec}\n\\setmainfont{texgyreheros-regular.otf}[ItalicFont={texgyreheros-italic.otf},BoldFont={texgyreheros-bold.otf},BoldItalicFont={texgyreheros-bolditalic.otf}]\n\\setsansfont{texgyreheros-regular.otf}[ItalicFont={texgyreheros-italic.otf},BoldFont={texgyreheros-bold.otf},BoldItalicFont={texgyreheros-bolditalic.otf}]\n\\renewcommand{\\familydefault}{\\sfdefault}\n\\usepackage[warnings-off={mathtools-colon,mathtools-overbracket}]{unicode-math}\n\\setmathfont{FiraMath-Regular.otf}[script-features={},sscript-features={}]\n\\setmathfont{texgyreheros-regular.otf}[range={up/num,up/Latin,up/latin,up/Greek,up/greek}]\n\\setmathfont{texgyreheros-italic.otf}[range={it/Latin,it/latin,it/Greek,it/greek}]\n\\setmathfont{texgyreheros-bold.otf}[range={bfup/num,bfup/Latin,bfup/latin}]\n\\setmathrm{texgyreheros-regular.otf}[ItalicFont={texgyreheros-italic.otf},BoldFont={texgyreheros-bold.otf}]\n\\providecommand{\\mathdefault}[1]{#1}\n\\makeatletter\n\\gdef\\calculate@math@sizes{%\n  \\dimen@\\f@size\\p@\n  \\@tempdimb\\defaultscriptratio\\dimen@\n  \\ifdim\\@tempdimb<5\\p@ \\@tempdimb5\\p@\\fi\n  \\dimen@\\defaultscriptscriptratio\\dimen@\n  \\ifdim\\dimen@<5\\p@ \\dimen@5\\p@\\fi\n  \\expandafter\\xdef\\csname S@\\f@size\\endcsname{%\n    \\gdef\\noexpand\\tf@size{\\f@size}%\n    \\gdef\\noexpand\\sf@size{\\strip@pt\\@tempdimb}%\n    \\gdef\\noexpand\\ssf@size{\\strip@pt\\dimen@}%\n    \\noexpand\\math@fontstrue}}\n\\makeatother\n\\ExplSyntaxOn\n\\cs_gset:Nn \\__um_superscript:n { #1 }\n\\ExplSyntaxOff",
+ "tikz_extra_preamble": "",
+ "pdf_page_mm": [
+  183.0,
+  71.0
+ ],
+ "raster_px": [
+  4323,
+  1678
+ ],
+ "raster_dpi": 600,
+ "files": {
+  "pdf": {
+   "path": "titanic_templates/titanic_violin_bootstrap/titanic_violin_bootstrap.pdf",
+   "sha256": "9835758949259545869627ad538f8192a1343dd71c5caada757c8030e6014964"
+  },
+  "svg": {
+   "path": "titanic_templates/titanic_violin_bootstrap/titanic_violin_bootstrap.svg",
+   "sha256": "e44d136a3ac203c4bb547cc8aea9d26bbc44348d21b84d28f83208137cba7d21"
+  },
+  "png": {
+   "path": "titanic_templates/titanic_violin_bootstrap/titanic_violin_bootstrap.png",
+   "sha256": "33a45e24552f7e72bbfefde2fc78732135517d1725f74da05fd48e81fbb02eb3"
+  },
+  "tiff": {
+   "path": "titanic_templates/titanic_violin_bootstrap/titanic_violin_bootstrap.tiff",
+   "sha256": "664341ef7e1f35bd6a4c1c778b1ec581d31ed0de503332fa802251820c517916"
+  }
+ },
+ "caption_sha256": "85a9ce4d3a47ebd184cef47e661ac7c0f569864dd9e0cf66324f421e1c990eba",
+ "commands": [
+  {
+   "cmd": [
+    "xelatex",
+    "-no-pdf",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "titanic_violin_bootstrap_pdf.tex"
+   ],
+   "returncode": 0,
+   "stdout_tail": "nd language 'Default'.\n\n\nPackage fontspec Warning: Font \"texgyreheros-bold\" does not contain requested\n(fontspec)                Script \"Math\".\n\n\nPackage fontspec Warning: OpenType feature 'Style=MathScript' (ssty) not\n(fontspec)                available for font 'texgyreheros-bold' with script\n(fontspec)                'CustomDefault' and language 'Default'.\n\n\nPackage fontspec Warning: OpenType feature 'Style=MathScriptScript' (ssty) not\n(fontspec)                available for font 'texgyreheros-bold' with script\n(fontspec)                'CustomDefault' and language 'Default'.\n\n(./titanic_violin_bootstrap_pdf.aux) [1] (./titanic_violin_bootstrap_pdf.aux) )\n\nOutput written on titanic_violin_bootstrap_pdf.xdv (1 page, 1433000 bytes).\nTranscript written on titanic_violin_bootstrap_pdf.log.\n",
+   "stderr_tail": ""
+  },
+  {
+   "cmd": [
+    "xdvipdfmx",
+    "-q",
+    "-o",
+    "titanic_violin_bootstrap.pdf",
+    "titanic_violin_bootstrap_pdf.xdv"
+   ],
+   "returncode": 0,
+   "stdout_tail": "",
+   "stderr_tail": ""
+  },
+  {
+   "cmd": [
+    "xelatex",
+    "-no-pdf",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "titanic_violin_bootstrap_svg.tex"
+   ],
+   "returncode": 0,
+   "stdout_tail": "and language 'Default'.\n\n\nPackage fontspec Warning: Font \"texgyreheros-bold\" does not contain requested\n(fontspec)                Script \"Math\".\n\n\nPackage fontspec Warning: OpenType feature 'Style=MathScript' (ssty) not\n(fontspec)                available for font 'texgyreheros-bold' with script\n(fontspec)                'CustomDefault' and language 'Default'.\n\n\nPackage fontspec Warning: OpenType feature 'Style=MathScriptScript' (ssty) not\n(fontspec)                available for font 'texgyreheros-bold' with script\n(fontspec)                'CustomDefault' and language 'Default'.\n\n(./titanic_violin_bootstrap_svg.aux) [1] (./titanic_violin_bootstrap_svg.aux) )\n\nOutput written on titanic_violin_bootstrap_svg.xdv (1 page, 976276 bytes).\nTranscript written on titanic_violin_bootstrap_svg.log.\n",
+   "stderr_tail": ""
+  },
+  {
+   "cmd": [
+    "dvisvgm",
+    "--font-format=woff2",
+    "--exact-bbox",
+    "--bbox=papersize",
+    "-o",
+    "titanic_violin_bootstrap.svg",
+    "titanic_violin_bootstrap_svg.xdv"
+   ],
+   "returncode": 0,
+   "stdout_tail": "",
+   "stderr_tail": "pre-processing DVI file (format version 7)\nprocessing page 1\n  graphic size: 520.6827pt x 202.0135pt (182.999039mm x 70.999625mm)\nCompressed 827 to 516.\nCompressed 682 to 369.\nCompressed 3039 to 2164.\n  output written to titanic_violin_bootstrap.svg\n1 of 1 page converted in 0.0864131 seconds\n"
+  }
+ ],
+ "text_objects": [
+  {
+   "text": "$0.0$",
+   "fontsize": 7.0,
+   "role": "ytick"
+  },
+  {
+   "text": "$0.2$",
+   "fontsize": 7.0,
+   "role": "ytick"
+  },
+  {
+   "text": "$0.4$",
+   "fontsize": 7.0,
+   "role": "ytick"
+  },
+  {
+   "text": "$0.6$",
+   "fontsize": 7.0,
+   "role": "ytick"
+  },
+  {
+   "text": "$0.8$",
+   "fontsize": 7.0,
+   "role": "ytick"
+  },
+  {
+   "text": "$1.0$",
+   "fontsize": 7.0,
+   "role": "ytick"
+  },
+  {
+   "text": "1st",
+   "fontsize": 7.0,
+   "role": "xcategory"
+  },
+  {
+   "text": "2nd",
+   "fontsize": 7.0,
+   "role": "xcategory"
+  },
+  {
+   "text": "3rd",
+   "fontsize": 7.0,
+   "role": "xcategory"
+  },
+  {
+   "text": "Passenger class",
+   "fontsize": 7.5,
+   "role": "xaxis"
+  },
+  {
+   "text": "Survival proportion",
+   "fontsize": 7.5,
+   "role": "yaxis"
+  },
+  {
+   "text": "a",
+   "fontsize": 9.5,
+   "role": "panel"
+  },
+  {
+   "text": "Female",
+   "fontsize": 7.0,
+   "role": "legend"
+  },
+  {
+   "text": "Male",
+   "fontsize": 7.0,
+   "role": "legend"
+  },
+  {
+   "text": "$-20$",
+   "fontsize": 7.0,
+   "role": "ytick"
+  },
+  {
+   "text": "$-15$",
+   "fontsize": 7.0,
+   "role": "ytick"
+  },
+  {
+   "text": "$-10$",
+   "fontsize": 7.0,
+   "role": "ytick"
+  },
+  {
+   "text": "$-5$",
+   "fontsize": 7.0,
+   "role": "ytick"
+  },
+  {
+   "text": "$0$",
+   "fontsize": 7.0,
+   "role": "ytick"
+  },
+  {
+   "text": "$5$",
+   "fontsize": 7.0,
+   "role": "ytick"
+  },
+  {
+   "text": "1st",
+   "fontsize": 7.0,
+   "role": "xcategory"
+  },
+  {
+   "text": "2nd",
+   "fontsize": 7.0,
+   "role": "xcategory"
+  },
+  {
+   "text": "3rd",
+   "fontsize": 7.0,
+   "role": "xcategory"
+  },
+  {
+   "text": "Passenger class",
+   "fontsize": 7.5,
+   "role": "xaxis"
+  },
+  {
+   "text": "Age difference (years)",
+   "fontsize": 7.5,
+   "role": "yaxis"
+  },
+  {
+   "text": "b",
+   "fontsize": 9.5,
+   "role": "panel"
+  }
+ ],
+ "text_audit": [],
+ "scene_mm": [
+  183.0,
+  71.0
+ ],
+ "template": "tpl_violin (Krill Figs 4-5)",
+ "drawn": [
+  [
+   {
+    "group": "1st",
+    "item": 0,
+    "tag": "female",
+    "filled": true,
+    "estimate": 0.9680851063829787,
+    "interval": [
+     0.925531914893617,
+     1.0
+    ],
+    "inner": null,
+    "overlay": [],
+    "side": [],
+    "violin": {
+     "n": 2000,
+     "kernel": "gaussian",
+     "bandwidth": 0.0038503175213778582,
+     "bandwidth_rule": "Scott (SD * n^-1/5)",
+     "min": 0.9042553191489362,
+     "max": 1.0,
+     "mean": 0.9685531914893619,
+     "median": 0.9680851063829787,
+     "grid_points": 240,
+     "truncation": "value range",
+     "points": {
+      "n": 2000,
+      "seed_key": "a|1|female",
+      "seed": 1377957258,
+      "colour": "#8C8C8C",
+      "opacity": 0.6,
+      "radius_mm": 0.08,
+      "spread": 0.96
+     },
+     "x_mm": 24.667,
+     "half_width_mm": 4.0,
+     "colour": "2C7FB8",
+     "filled": true,
+     "height_mm": 4.261,
+     "marker_radius_mm": 0.6
+    }
+   },
+   {
+    "group": "1st",
+    "item": 1,
+    "tag": "male",
+    "filled": false,
+    "estimate": 0.36885245901639346,
+    "interval": [
+     0.28688524590163933,
+     0.45901639344262296
+    ],
+    "inner": null,
+    "overlay": [],
+    "side": [],
+    "violin": {
+     "n": 2000,
+     "kernel": "gaussian",
+     "bandwidth": 0.009645183065346459,
+     "bandwidth_rule": "Scott (SD * n^-1/5)",
+     "min": 0.22131147540983606,
+     "max": 0.5245901639344263,
+     "mean": 0.36788114754098367,
+     "median": 0.36885245901639346,
+     "grid_points": 240,
+     "truncation": "value range",
+     "points": {
+      "n": 2000,
+      "seed_key": "a|1|male",
+      "seed": 3580240736,
+      "colour": "#8C8C8C",
+      "opacity": 0.6,
+      "radius_mm": 0.08,
+      "spread": 0.96
+     },
+     "x_mm": 34.667,
+     "half_width_mm": 4.0,
+     "colour": "2C7FB8",
+     "filled": false,
+     "height_mm": 13.496,
+     "marker_radius_mm": 1.0
+    }
+   },
+   {
+    "group": "2nd",
+    "item": 0,
+    "tag": "female",
+    "filled": true,
+    "estimate": 0.9210526315789473,
+    "interval": [
+     0.8552631578947368,
+     0.9736842105263158
+    ],
+    "inner": null,
+    "overlay": [],
+    "side": [],
+    "violin": {
+     "n": 2000,
+     "kernel": "gaussian",
+     "bandwidth": 0.006737182284010164,
+     "bandwidth_rule": "Scott (SD * n^-1/5)",
+     "min": 0.8157894736842105,
+     "max": 1.0,
+     "mean": 0.9198026315789475,
+     "median": 0.9210526315789473,
+     "grid_points": 240,
+     "truncation": "value range",
+     "points": {
+      "n": 2000,
+      "seed_key": "a|2|female",
+      "seed": 3702452841,
+      "colour": "#8C8C8C",
+      "opacity": 0.6,
+      "radius_mm": 0.08,
+      "spread": 0.96
+     },
+     "x_mm": 48.0,
+     "half_width_mm": 4.0,
+     "colour": "A184BC",
+     "filled": true,
+     "height_mm": 8.197,
+     "marker_radius_mm": 1.0
+    }
+   },
+   {
+    "group": "2nd",
+    "item": 1,
+    "tag": "male",
+    "filled": false,
+    "estimate": 0.1574074074074074,
+    "interval": [
+     0.09259259259259259,
+     0.2222222222222222
+    ],
+    "inner": null,
+    "overlay": [],
+    "side": [],
+    "violin": {
+     "n": 2000,
+     "kernel": "gaussian",
+     "bandwidth": 0.0074482265429255,
+     "bandwidth_rule": "Scott (SD * n^-1/5)",
+     "min": 0.05555555555555555,
+     "max": 0.26851851851851855,
+     "mean": 0.15640740740740738,
+     "median": 0.1574074074074074,
+     "grid_points": 240,
+     "truncation": "value range",
+     "points": {
+      "n": 2000,
+      "seed_key": "a|2|male",
+      "seed": 1408389582,
+      "colour": "#8C8C8C",
+      "opacity": 0.6,
+      "radius_mm": 0.08,
+      "spread": 0.96
+     },
+     "x_mm": 58.0,
+     "half_width_mm": 4.0,
+     "colour": "A184BC",
+     "filled": false,
+     "height_mm": 9.477,
+     "marker_radius_mm": 1.0
+    }
+   },
+   {
+    "group": "3rd",
+    "item": 0,
+    "tag": "female",
+    "filled": true,
+    "estimate": 0.5,
+    "interval": [
+     0.4166666666666667,
+     0.5833333333333334
+    ],
+    "inner": null,
+    "overlay": [],
+    "side": [],
+    "violin": {
+     "n": 2000,
+     "kernel": "gaussian",
+     "bandwidth": 0.009103324796970496,
+     "bandwidth_rule": "Scott (SD * n^-1/5)",
+     "min": 0.3541666666666667,
+     "max": 0.6597222222222222,
+     "mean": 0.5003715277777777,
+     "median": 0.5,
+     "grid_points": 240,
+     "truncation": "value range",
+     "points": {
+      "n": 2000,
+      "seed_key": "a|3|female",
+      "seed": 268759799,
+      "colour": "#8C8C8C",
+      "opacity": 0.6,
+      "radius_mm": 0.08,
+      "spread": 0.96
+     },
+     "x_mm": 71.333,
+     "half_width_mm": 4.0,
+     "colour": "E08E2B",
+     "filled": true,
+     "height_mm": 13.597,
+     "marker_radius_mm": 1.0
+    }
+   },
+   {
+    "group": "3rd",
+    "item": 1,
+    "tag": "male",
+    "filled": false,
+    "estimate": 0.13544668587896252,
+    "interval": [
+     0.10086455331412104,
+     0.17002881844380405
+    ],
+    "inner": null,
+    "overlay": [],
+    "side": [],
+    "violin": {
+     "n": 2000,
+     "kernel": "gaussian",
+     "bandwidth": 0.003949049923340122,
+     "bandwidth_rule": "Scott (SD * n^-1/5)",
+     "min": 0.07492795389048991,
+     "max": 0.1930835734870317,
+     "mean": 0.13447982708933717,
+     "median": 0.13544668587896252,
+     "grid_points": 240,
+     "truncation": "value range",
+     "points": {
+      "n": 2000,
+      "seed_key": "a|3|male",
+      "seed": 2561573483,
+      "colour": "#8C8C8C",
+      "opacity": 0.6,
+      "radius_mm": 0.08,
+      "spread": 0.96
+     },
+     "x_mm": 81.333,
+     "half_width_mm": 4.0,
+     "colour": "E08E2B",
+     "filled": false,
+     "height_mm": 5.258,
+     "marker_radius_mm": 1.0
+    }
+   }
+  ],
+  [
+   {
+    "group": "1st",
+    "item": 0,
+    "tag": null,
+    "filled": true,
+    "estimate": -8.327115778688523,
+    "interval": [
+     -13.740749786543713,
+     -3.0173320952868816
+    ],
+    "inner": [
+     -12.66625589139344,
+     -3.9718227459016386
+    ],
+    "overlay": [],
+    "side": [],
+    "violin": {
+     "n": 2000,
+     "kernel": "gaussian",
+     "bandwidth": 0.4892212659926827,
+     "bandwidth_rule": "Scott (SD * n^-1/5)",
+     "min": -18.297832991803276,
+     "max": -0.9081711065573757,
+     "mean": -8.377617095286885,
+     "median": -8.411388319672131,
+     "grid_points": 240,
+     "truncation": "value range",
+     "points": {
+      "n": 2000,
+      "seed_key": "b|1",
+      "seed": 1715925148,
+      "colour": "#8C8C8C",
+      "opacity": 0.6,
+      "radius_mm": 0.08,
+      "spread": 0.96
+     },
+     "x_mm": 122.667,
+     "half_width_mm": 4.0,
+     "colour": "2C7FB8",
+     "filled": true,
+     "height_mm": 30.954,
+     "marker_radius_mm": 1.0
+    }
+   },
+   {
+    "group": "2nd",
+    "item": 0,
+    "tag": null,
+    "filled": true,
+    "estimate": -7.642878179384205,
+    "interval": [
+     -12.41221921017403,
+     -2.5962248995983916
+    ],
+    "inner": [
+     -11.60109638554217,
+     -3.6157513386880944
+    ],
+    "overlay": [],
+    "side": [],
+    "violin": {
+     "n": 2000,
+     "kernel": "gaussian",
+     "bandwidth": 0.448394505038717,
+     "bandwidth_rule": "Scott (SD * n^-1/5)",
+     "min": -14.107456492637215,
+     "max": -0.12230254350736303,
+     "mean": -7.620070803212851,
+     "median": -7.530542168674701,
+     "grid_points": 240,
+     "truncation": "value range",
+     "points": {
+      "n": 2000,
+      "seed_key": "b|2",
+      "seed": 4283408678,
+      "colour": "#8C8C8C",
+      "opacity": 0.6,
+      "radius_mm": 0.08,
+      "spread": 0.96
+     },
+     "x_mm": 146.0,
+     "half_width_mm": 4.0,
+     "colour": "A184BC",
+     "filled": true,
+     "height_mm": 24.894,
+     "marker_radius_mm": 1.0
+    }
+   },
+   {
+    "group": "3rd",
+    "item": 0,
+    "tag": null,
+    "filled": true,
+    "estimate": -5.909437908496734,
+    "interval": [
+     -9.608808133623818,
+     -2.373703304284675
+    ],
+    "inner": [
+     -8.863925925925924,
+     -2.8507350762527235
+    ],
+    "overlay": [],
+    "side": [],
+    "violin": {
+     "n": 2000,
+     "kernel": "gaussian",
+     "bandwidth": 0.3348430200798224,
+     "bandwidth_rule": "Scott (SD * n^-1/5)",
+     "min": -10.68481917211329,
+     "max": 1.205010893246186,
+     "mean": -5.914204464052287,
+     "median": -5.957115468409585,
+     "grid_points": 240,
+     "truncation": "value range",
+     "points": {
+      "n": 2000,
+      "seed_key": "b|3",
+      "seed": 2286457264,
+      "colour": "#8C8C8C",
+      "opacity": 0.6,
+      "radius_mm": 0.08,
+      "spread": 0.96
+     },
+     "x_mm": 169.333,
+     "half_width_mm": 4.0,
+     "colour": "E08E2B",
+     "filled": true,
+     "height_mm": 21.164,
+     "marker_radius_mm": 1.0
+    }
+   }
+  ]
+ ]
+}

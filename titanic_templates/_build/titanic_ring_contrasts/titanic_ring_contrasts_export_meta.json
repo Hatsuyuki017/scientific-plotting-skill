@@ -1,0 +1,1900 @@
+{
+ "figure_id": "titanic_ring_contrasts",
+ "created_utc": "2026-12-05T08:38:49Z",
+ "standard": "Krill workspace FIGURE_STANDARD.md (2026-10-10), generalised",
+ "pubfig_version": "1.0.0",
+ "backend_chain": "TikZ source -> xelatex (pgfsys-xetex) + xdvipdfmx -> PDF; xelatex (pgfsys-dvisvgm) + dvisvgm --font-format=woff2 -> SVG; PyMuPDF raster of PDF -> PNG/TIFF",
+ "tools": {
+  "engine": "XeTeX 3.141592653-2.6-0.999995 (TeX Live 2023/Debian)",
+  "xdvipdfmx": "This is xdvipdfmx Version 20220710 by the DVIPDFMx project team,",
+  "dvisvgm": "dvisvgm 3.2.1",
+  "matplotlib": "3.11.2",
+  "pymupdf": "2.2",
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39"
+ },
+ "fonts": {
+  "text": "TeX Gyre Heros (Helvetica clone)",
+  "text_files_or_names": {
+   "regular": "texgyreheros-regular.otf",
+   "italic": "texgyreheros-italic.otf",
+   "bold": "texgyreheros-bold.otf",
+   "bolditalic": "texgyreheros-bolditalic.otf"
+  },
+  "math_operators": "Fira Math (FiraMath-Regular.otf)",
+  "degree_ring": "math font's own U+2218",
+  "digits_latin_in_math": "TeX Gyre Heros (Helvetica clone)",
+  "greek_in_math": "TeX Gyre Heros (Helvetica clone)",
+  "fallback_used": true,
+  "notes": "ssty optical variants disabled; math script sizes clamped to >= 5 pt; primes set without extra raise"
+ },
+ "preamble": "\\usepackage{fontspec}\n\\setmainfont{texgyreheros-regular.otf}[ItalicFont={texgyreheros-italic.otf},BoldFont={texgyreheros-bold.otf},BoldItalicFont={texgyreheros-bolditalic.otf}]\n\\setsansfont{texgyreheros-regular.otf}[ItalicFont={texgyreheros-italic.otf},BoldFont={texgyreheros-bold.otf},BoldItalicFont={texgyreheros-bolditalic.otf}]\n\\renewcommand{\\familydefault}{\\sfdefault}\n\\usepackage[warnings-off={mathtools-colon,mathtools-overbracket}]{unicode-math}\n\\setmathfont{FiraMath-Regular.otf}[script-features={},sscript-features={}]\n\\setmathfont{texgyreheros-regular.otf}[range={up/num,up/Latin,up/latin,up/Greek,up/greek}]\n\\setmathfont{texgyreheros-italic.otf}[range={it/Latin,it/latin,it/Greek,it/greek}]\n\\setmathfont{texgyreheros-bold.otf}[range={bfup/num,bfup/Latin,bfup/latin}]\n\\setmathrm{texgyreheros-regular.otf}[ItalicFont={texgyreheros-italic.otf},BoldFont={texgyreheros-bold.otf}]\n\\providecommand{\\mathdefault}[1]{#1}\n\\makeatletter\n\\gdef\\calculate@math@sizes{%\n  \\dimen@\\f@size\\p@\n  \\@tempdimb\\defaultscriptratio\\dimen@\n  \\ifdim\\@tempdimb<5\\p@ \\@tempdimb5\\p@\\fi\n  \\dimen@\\defaultscriptscriptratio\\dimen@\n  \\ifdim\\dimen@<5\\p@ \\dimen@5\\p@\\fi\n  \\expandafter\\xdef\\csname S@\\f@size\\endcsname{%\n    \\gdef\\noexpand\\tf@size{\\f@size}%\n    \\gdef\\noexpand\\sf@size{\\strip@pt\\@tempdimb}%\n    \\gdef\\noexpand\\ssf@size{\\strip@pt\\dimen@}%\n    \\noexpand\\math@fontstrue}}\n\\makeatother\n\\ExplSyntaxOn\n\\cs_gset:Nn \\__um_superscript:n { #1 }\n\\ExplSyntaxOff",
+ "tikz_extra_preamble": "",
+ "pdf_page_mm": [
+  183.0,
+  163.0
+ ],
+ "raster_px": [
+  4323,
+  3851
+ ],
+ "raster_dpi": 600,
+ "files": {
+  "pdf": {
+   "path": "titanic_templates/titanic_ring_contrasts/titanic_ring_contrasts.pdf",
+   "sha256": "0083a7282e73a4f5876cdc0d567900e7ad41a9ba77a6dbc2c4e41a0b22eb547f"
+  },
+  "svg": {
+   "path": "titanic_templates/titanic_ring_contrasts/titanic_ring_contrasts.svg",
+   "sha256": "554d419df1977571a1ac0f3dc8d2ebc825c0da259e9a496028b530d172d27c96"
+  },
+  "png": {
+   "path": "titanic_templates/titanic_ring_contrasts/titanic_ring_contrasts.png",
+   "sha256": "7dd71251a7c39042f731ed693b450b355eaf927274f9542bda3c9e0825a2887e"
+  },
+  "tiff": {
+   "path": "titanic_templates/titanic_ring_contrasts/titanic_ring_contrasts.tiff",
+   "sha256": "e9ca019ed74b842a1a63ee0dca936f573e1acafd2857923c4d7343964066292e"
+  }
+ },
+ "caption_sha256": "50451acda36d51882dacae5f6ad92f0bfaf0d9ae67777d8fd3bad4b8986fd60c",
+ "commands": [
+  {
+   "cmd": [
+    "xelatex",
+    "-no-pdf",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "titanic_ring_contrasts_pdf.tex"
+   ],
+   "returncode": 0,
+   "stdout_tail": "Default' and language 'Default'.\n\n\nPackage fontspec Warning: Font \"texgyreheros-bold\" does not contain requested\n(fontspec)                Script \"Math\".\n\n\nPackage fontspec Warning: OpenType feature 'Style=MathScript' (ssty) not\n(fontspec)                available for font 'texgyreheros-bold' with script\n(fontspec)                'CustomDefault' and language 'Default'.\n\n\nPackage fontspec Warning: OpenType feature 'Style=MathScriptScript' (ssty) not\n(fontspec)                available for font 'texgyreheros-bold' with script\n(fontspec)                'CustomDefault' and language 'Default'.\n\n(./titanic_ring_contrasts_pdf.aux) [1] (./titanic_ring_contrasts_pdf.aux) )\nOutput written on titanic_ring_contrasts_pdf.xdv (1 page, 104452 bytes).\nTranscript written on titanic_ring_contrasts_pdf.log.\n",
+   "stderr_tail": ""
+  },
+  {
+   "cmd": [
+    "xdvipdfmx",
+    "-q",
+    "-o",
+    "titanic_ring_contrasts.pdf",
+    "titanic_ring_contrasts_pdf.xdv"
+   ],
+   "returncode": 0,
+   "stdout_tail": "",
+   "stderr_tail": ""
+  },
+  {
+   "cmd": [
+    "xelatex",
+    "-no-pdf",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "titanic_ring_contrasts_svg.tex"
+   ],
+   "returncode": 0,
+   "stdout_tail": "Default' and language 'Default'.\n\n\nPackage fontspec Warning: Font \"texgyreheros-bold\" does not contain requested\n(fontspec)                Script \"Math\".\n\n\nPackage fontspec Warning: OpenType feature 'Style=MathScript' (ssty) not\n(fontspec)                available for font 'texgyreheros-bold' with script\n(fontspec)                'CustomDefault' and language 'Default'.\n\n\nPackage fontspec Warning: OpenType feature 'Style=MathScriptScript' (ssty) not\n(fontspec)                available for font 'texgyreheros-bold' with script\n(fontspec)                'CustomDefault' and language 'Default'.\n\n(./titanic_ring_contrasts_svg.aux) [1] (./titanic_ring_contrasts_svg.aux) )\nOutput written on titanic_ring_contrasts_svg.xdv (1 page, 114272 bytes).\nTranscript written on titanic_ring_contrasts_svg.log.\n",
+   "stderr_tail": ""
+  },
+  {
+   "cmd": [
+    "dvisvgm",
+    "--font-format=woff2",
+    "--exact-bbox",
+    "--bbox=papersize",
+    "-o",
+    "titanic_ring_contrasts.svg",
+    "titanic_ring_contrasts_svg.xdv"
+   ],
+   "returncode": 0,
+   "stdout_tail": "",
+   "stderr_tail": "pre-processing DVI file (format version 7)\nprocessing page 1\n  graphic size: 520.6827pt x 463.77748pt (182.999039mm x 162.999142mm)\nCompressed 850 to 535.\nCompressed 3525 to 2466.\n  output written to titanic_ring_contrasts.svg\n1 of 1 page converted in 0.044106 seconds\n"
+  }
+ ],
+ "text_objects": [
+  {
+   "text": "1st",
+   "fontsize": 6.5,
+   "role": "bar_label"
+  },
+  {
+   "text": "2nd",
+   "fontsize": 6.5,
+   "role": "bar_label"
+  },
+  {
+   "text": "3rd",
+   "fontsize": 6.5,
+   "role": "bar_label"
+  },
+  {
+   "text": "Female $-$ male",
+   "fontsize": 6.5,
+   "role": "group_label"
+  },
+  {
+   "text": "1st$^{\\dagger}$",
+   "fontsize": 6.5,
+   "role": "bar_label"
+  },
+  {
+   "text": "2nd$^{\\dagger}$",
+   "fontsize": 6.5,
+   "role": "bar_label"
+  },
+  {
+   "text": "3rd",
+   "fontsize": 6.5,
+   "role": "bar_label"
+  },
+  {
+   "text": "Child $-$ adult",
+   "fontsize": 6.5,
+   "role": "group_label"
+  },
+  {
+   "text": "1st",
+   "fontsize": 6.5,
+   "role": "bar_label"
+  },
+  {
+   "text": "2nd",
+   "fontsize": 6.5,
+   "role": "bar_label"
+  },
+  {
+   "text": "3rd",
+   "fontsize": 6.5,
+   "role": "bar_label"
+  },
+  {
+   "text": "With family $-$ alone",
+   "fontsize": 6.5,
+   "role": "group_label"
+  },
+  {
+   "text": "1st",
+   "fontsize": 6.5,
+   "role": "bar_label"
+  },
+  {
+   "text": "2nd$^{\\dagger}$",
+   "fontsize": 6.5,
+   "role": "bar_label"
+  },
+  {
+   "text": "3rd$^{\\dagger}$",
+   "fontsize": 6.5,
+   "role": "bar_label"
+  },
+  {
+   "text": "Cabin recorded $-$ not",
+   "fontsize": 6.5,
+   "role": "group_label"
+  },
+  {
+   "text": "1st",
+   "fontsize": 6.5,
+   "role": "bar_label"
+  },
+  {
+   "text": "2nd$^{\\dagger}$",
+   "fontsize": 6.5,
+   "role": "bar_label"
+  },
+  {
+   "text": "3rd",
+   "fontsize": 6.5,
+   "role": "bar_label"
+  },
+  {
+   "text": "Cherbourg $-$ Southampton",
+   "fontsize": 6.5,
+   "role": "group_label"
+  },
+  {
+   "text": "$5.7$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$5.7$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$6.1$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$5.8$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$5.7$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$5.7$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$22.2$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$13.3$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$13.9$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$6.7$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$8.6$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$9.0$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$7.5$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$7.5$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$9.2$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$5.3$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$9.1$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$5.5$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$10.7$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$5.8$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$6.2$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$10.5$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$15.5$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$7.3$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$7.0$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$12.5$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$18.3$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$9.2$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$9.6$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$16.5$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$8.6$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$7.5$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$16.7$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$8.5$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$8.5$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$15.0$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$7.7$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$7.9$",
+   "fontsize": 5.0,
+   "role": "band_width"
+  },
+  {
+   "text": "$-20$",
+   "fontsize": 6.0,
+   "role": "scale_tick"
+  },
+  {
+   "text": "$20$",
+   "fontsize": 6.0,
+   "role": "scale_tick"
+  },
+  {
+   "text": "$40$",
+   "fontsize": 6.0,
+   "role": "scale_tick"
+  },
+  {
+   "text": "$60$",
+   "fontsize": 6.0,
+   "role": "scale_tick"
+  },
+  {
+   "text": "$80$",
+   "fontsize": 6.0,
+   "role": "scale_tick"
+  },
+  {
+   "text": "$0$",
+   "fontsize": 6.0,
+   "role": "scale_tick"
+  },
+  {
+   "text": "$\\Delta$ survival (percentage points)",
+   "fontsize": 7.0,
+   "role": "scale_title"
+  },
+  {
+   "text": "Bootstrap quantile",
+   "fontsize": 6.5,
+   "role": "legend_title"
+  },
+  {
+   "text": "$2.5$--$25\\%$",
+   "fontsize": 6.5,
+   "role": "legend"
+  },
+  {
+   "text": "$25$--$50\\%$",
+   "fontsize": 6.5,
+   "role": "legend"
+  },
+  {
+   "text": "$50$--$75\\%$",
+   "fontsize": 6.5,
+   "role": "legend"
+  },
+  {
+   "text": "$75$--$97.5\\%$",
+   "fontsize": 6.5,
+   "role": "legend"
+  }
+ ],
+ "text_audit": [
+  {
+   "text": "$5.7$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$5.7$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$6.1$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$5.8$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$5.7$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$5.7$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$22.2$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$13.3$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$13.9$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$6.7$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$8.6$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$9.0$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$7.5$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$7.5$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$9.2$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$5.3$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$9.1$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$5.5$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$10.7$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$5.8$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$6.2$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$10.5$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$15.5$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$7.3$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$7.0$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$12.5$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$18.3$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$9.2$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$9.6$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$16.5$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$8.6$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$7.5$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$16.7$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$8.5$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$8.5$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$15.0$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$7.7$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  },
+  {
+   "text": "$7.9$",
+   "fontsize": 5.0,
+   "reasons": [
+    "below_min_pt (5.0 pt)"
+   ]
+  }
+ ],
+ "scene_mm": [
+  183.0,
+  163.0
+ ],
+ "template": "tpl_ring (Krill Fig. 6)",
+ "ring": {
+  "bars": [
+   {
+    "group": 0,
+    "label": "1st",
+    "flag": false,
+    "q": [
+     50.99407045692361,
+     56.644576212068365,
+     59.923264736658524,
+     63.28915242413673,
+     68.93965817928148
+    ],
+    "angle_deg": 71.0667,
+    "half_width_deg": 8.7467,
+    "radii_mm": [
+     61.3777,
+     63.5249,
+     64.7708,
+     66.0499,
+     68.1971
+    ],
+    "cells": [
+     {
+      "band": "$2.5$--$25\\%$",
+      "lower": 50.99407045692361,
+      "upper": 56.644576212068365,
+      "width": 5.650505755144756,
+      "label": "5.7",
+      "orientation": "across"
+     },
+     {
+      "band": "$25$--$50\\%$",
+      "lower": 56.644576212068365,
+      "upper": 59.923264736658524,
+      "width": 3.2786885245901587,
+      "label": null,
+      "orientation": null
+     },
+     {
+      "band": "$50$--$75\\%$",
+      "lower": 59.923264736658524,
+      "upper": 63.28915242413673,
+      "width": 3.3658876874782067,
+      "label": null,
+      "orientation": null
+     },
+     {
+      "band": "$75$--$97.5\\%$",
+      "lower": 63.28915242413673,
+      "upper": 68.93965817928148,
+      "width": 5.650505755144749,
+      "label": "5.7",
+      "orientation": "across"
+     }
+    ]
+   },
+   {
+    "group": 0,
+    "label": "2nd",
+    "flag": false,
+    "q": [
+     67.10526315789474,
+     73.19688109161794,
+     76.36452241715399,
+     79.31286549707602,
+     85.08771929824562
+    ],
+    "angle_deg": 49.2,
+    "half_width_deg": 8.7467,
+    "radii_mm": [
+     67.5,
+     69.8148,
+     71.0185,
+     72.1389,
+     74.3333
+    ],
+    "cells": [
+     {
+      "band": "$2.5$--$25\\%$",
+      "lower": 67.10526315789474,
+      "upper": 73.19688109161794,
+      "width": 6.0916179337231995,
+      "label": "6.1",
+      "orientation": "across"
+     },
+     {
+      "band": "$25$--$50\\%$",
+      "lower": 73.19688109161794,
+      "upper": 76.36452241715399,
+      "width": 3.167641325536053,
+      "label": null,
+      "orientation": null
+     },
+     {
+      "band": "$50$--$75\\%$",
+      "lower": 76.36452241715399,
+      "upper": 79.31286549707602,
+      "width": 2.948343079922026,
+      "label": null,
+      "orientation": null
+     },
+     {
+      "band": "$75$--$97.5\\%$",
+      "lower": 79.31286549707602,
+      "upper": 85.08771929824562,
+      "width": 5.7748538011695985,
+      "label": "5.8",
+      "orientation": "across"
+     }
+    ]
+   },
+   {
+    "group": 0,
+    "label": "3rd",
+    "flag": false,
+    "q": [
+     27.663704771053478,
+     33.33733589497279,
+     36.42931476144733,
+     39.59684197886648,
+     45.31430115273775
+    ],
+    "angle_deg": 27.3333,
+    "half_width_deg": 8.7467,
+    "radii_mm": [
+     52.5122,
+     54.6682,
+     55.8431,
+     57.0468,
+     59.2194
+    ],
+    "cells": [
+     {
+      "band": "$2.5$--$25\\%$",
+      "lower": 27.663704771053478,
+      "upper": 33.33733589497279,
+      "width": 5.673631123919311,
+      "label": "5.7",
+      "orientation": "across"
+     },
+     {
+      "band": "$25$--$50\\%$",
+      "lower": 33.33733589497279,
+      "upper": 36.42931476144733,
+      "width": 3.091978866474541,
+      "label": null,
+      "orientation": null
+     },
+     {
+      "band": "$50$--$75\\%$",
+      "lower": 36.42931476144733,
+      "upper": 39.59684197886648,
+      "width": 3.167527217419149,
+      "label": null,
+      "orientation": null
+     },
+     {
+      "band": "$75$--$97.5\\%$",
+      "lower": 39.59684197886648,
+      "upper": 45.31430115273775,
+      "width": 5.717459173871269,
+      "label": "5.7",
+      "orientation": "across"
+     }
+    ]
+   },
+   {
+    "group": 1,
+    "label": "1st",
+    "flag": true,
+    "q": [
+     -16.666666666666664,
+     5.5555555555555465,
+     18.88888888888889,
+     32.77777777777777,
+     39.44444444444445
+    ],
+    "angle_deg": 1.4667,
+    "half_width_deg": 8.7467,
+    "radii_mm": [
+     35.6667,
+     44.1111,
+     49.1778,
+     54.4556,
+     56.9889
+    ],
+    "cells": [
+     {
+      "band": "$2.5$--$25\\%$",
+      "lower": -16.666666666666664,
+      "upper": 5.5555555555555465,
+      "width": 22.22222222222221,
+      "label": "22.2",
+      "orientation": "across"
+     },
+     {
+      "band": "$25$--$50\\%$",
+      "lower": 5.5555555555555465,
+      "upper": 18.88888888888889,
+      "width": 13.333333333333343,
+      "label": "13.3",
+      "orientation": "across"
+     },
+     {
+      "band": "$50$--$75\\%$",
+      "lower": 18.88888888888889,
+      "upper": 32.77777777777777,
+      "width": 13.888888888888882,
+      "label": "13.9",
+      "orientation": "across"
+     },
+     {
+      "band": "$75$--$97.5\\%$",
+      "lower": 32.77777777777777,
+      "upper": 39.44444444444445,
+      "width": 6.6666666666666785,
+      "label": "6.7",
+      "orientation": "across"
+     }
+    ]
+   },
+   {
+    "group": 1,
+    "label": "2nd",
+    "flag": true,
+    "q": [
+     51.28246753246753,
+     55.84415584415585,
+     58.44155844155844,
+     61.038961038961034,
+     65.5844155844156
+    ],
+    "angle_deg": -20.4,
+    "half_width_deg": 8.7467,
+    "radii_mm": [
+     61.4873,
+     63.2208,
+     64.2078,
+     65.1948,
+     66.9221
+    ],
+    "cells": [
+     {
+      "band": "$2.5$--$25\\%$",
+      "lower": 51.28246753246753,
+      "upper": 55.84415584415585,
+      "width": 4.561688311688322,
+      "label": null,
+      "orientation": null
+     },
+     {
+      "band": "$25$--$50\\%$",
+      "lower": 55.84415584415585,
+      "upper": 58.44155844155844,
+      "width": 2.597402597402592,
+      "label": null,
+      "orientation": null
+     },
+     {
+      "band": "$50$--$75\\%$",
+      "lower": 58.44155844155844,
+      "upper": 61.038961038961034,
+      "width": 2.597402597402592,
+      "label": null,
+      "orientation": null
+     },
+     {
+      "band": "$75$--$97.5\\%$",
+      "lower": 61.038961038961034,
+      "upper": 65.5844155844156,
+      "width": 4.545454545454561,
+      "label": null,
+      "orientation": null
+     }
+    ]
+   },
+   {
+    "group": 1,
+    "label": "3rd",
+    "flag": false,
+    "q": [
+     10.118425635667014,
+     18.69847904330663,
+     23.2381284105422,
+     27.992569371879718,
+     36.94995936375246
+    ],
+    "angle_deg": -42.2667,
+    "half_width_deg": 8.7467,
+    "radii_mm": [
+     45.845,
+     49.1054,
+     50.8305,
+     52.6372,
+     56.041
+    ],
+    "cells": [
+     {
+      "band": "$2.5$--$25\\%$",
+      "lower": 10.118425635667014,
+      "upper": 18.69847904330663,
+      "width": 8.580053407639616,
+      "label": "8.6",
+      "orientation": "across"
+     },
+     {
+      "band": "$25$--$50\\%$",
+      "lower": 18.69847904330663,
+      "upper": 23.2381284105422,
+      "width": 4.539649367235569,
+      "label": null,
+      "orientation": null
+     },
+     {
+      "band": "$50$--$75\\%$",
+      "lower": 23.2381284105422,
+      "upper": 27.992569371879718,
+      "width": 4.754440961337519,
+      "label": null,
+      "orientation": null
+     },
+     {
+      "band": "$75$--$97.5\\%$",
+      "lower": 27.992569371879718,
+      "upper": 36.94995936375246,
+      "width": 8.957389991872745,
+      "label": "9.0",
+      "orientation": "across"
+     }
+    ]
+   },
+   {
+    "group": 2,
+    "label": "1st",
+    "flag": false,
+    "q": [
+     7.622395610048871,
+     15.116179370659344,
+     19.66903884077853,
+     24.273343050673063,
+     31.75040727085655
+    ],
+    "angle_deg": -68.1333,
+    "half_width_deg": 8.7467,
+    "radii_mm": [
+     44.8965,
+     47.7441,
+     49.4742,
+     51.2239,
+     54.0652
+    ],
+    "cells": [
+     {
+      "band": "$2.5$--$25\\%$",
+      "lower": 7.622395610048871,
+      "upper": 15.116179370659344,
+      "width": 7.493783760610473,
+      "label": "7.5",
+      "orientation": "across"
+     },
+     {
+      "band": "$25$--$50\\%$",
+      "lower": 15.116179370659344,
+      "upper": 19.66903884077853,
+      "width": 4.552859470119186,
+      "label": null,
+      "orientation": null
+     },
+     {
+      "band": "$50$--$75\\%$",
+      "lower": 19.66903884077853,
+      "upper": 24.273343050673063,
+      "width": 4.604304209894533,
+      "label": null,
+      "orientation": null
+     },
+     {
+      "band": "$75$--$97.5\\%$",
+      "lower": 24.273343050673063,
+      "upper": 31.75040727085655,
+      "width": 7.477064220183486,
+      "label": "7.5",
+      "orientation": "across"
+     }
+    ]
+   },
+   {
+    "group": 2,
+    "label": "2nd",
+    "flag": false,
+    "q": [
+     15.093749999999996,
+     24.326923076923073,
+     28.846153846153843,
+     34.13461538461539,
+     43.27644230769227
+    ],
+    "angle_deg": -90.0,
+    "half_width_deg": 8.7467,
+    "radii_mm": [
+     47.7356,
+     51.2442,
+     52.9615,
+     54.9712,
+     58.445
+    ],
+    "cells": [
+     {
+      "band": "$2.5$--$25\\%$",
+      "lower": 15.093749999999996,
+      "upper": 24.326923076923073,
+      "width": 9.233173076923077,
+      "label": "9.2",
+      "orientation": "across"
+     },
+     {
+      "band": "$25$--$50\\%$",
+      "lower": 24.326923076923073,
+      "upper": 28.846153846153843,
+      "width": 4.51923076923077,
+      "label": null,
+      "orientation": null
+     },
+     {
+      "band": "$50$--$75\\%$",
+      "lower": 28.846153846153843,
+      "upper": 34.13461538461539,
+      "width": 5.288461538461544,
+      "label": "5.3",
+      "orientation": "across"
+     },
+     {
+      "band": "$75$--$97.5\\%$",
+      "lower": 34.13461538461539,
+      "upper": 43.27644230769227,
+      "width": 9.141826923076884,
+      "label": "9.1",
+      "orientation": "across"
+     }
+    ]
+   },
+   {
+    "group": 2,
+    "label": "3rd",
+    "flag": false,
+    "q": [
+     0.43399312486138497,
+     5.594366821911731,
+     8.316699933466404,
+     11.38463813114512,
+     16.924345752938553
+    ],
+    "angle_deg": -111.8667,
+    "half_width_deg": 8.7467,
+    "radii_mm": [
+     42.1649,
+     44.1259,
+     45.1603,
+     46.3262,
+     48.4313
+    ],
+    "cells": [
+     {
+      "band": "$2.5$--$25\\%$",
+      "lower": 0.43399312486138497,
+      "upper": 5.594366821911731,
+      "width": 5.160373697050345,
+      "label": null,
+      "orientation": null
+     },
+     {
+      "band": "$25$--$50\\%$",
+      "lower": 5.594366821911731,
+      "upper": 8.316699933466404,
+      "width": 2.722333111554674,
+      "label": null,
+      "orientation": null
+     },
+     {
+      "band": "$50$--$75\\%$",
+      "lower": 8.316699933466404,
+      "upper": 11.38463813114512,
+      "width": 3.067938197678716,
+      "label": null,
+      "orientation": null
+     },
+     {
+      "band": "$75$--$97.5\\%$",
+      "lower": 11.38463813114512,
+      "upper": 16.924345752938553,
+      "width": 5.539707621793433,
+      "label": "5.5",
+      "orientation": "across"
+     }
+    ]
+   },
+   {
+    "group": 3,
+    "label": "1st",
+    "flag": false,
+    "q": [
+     2.500000000000002,
+     13.181818181818173,
+     18.97727272727273,
+     25.22727272727273,
+     35.69034090909086
+    ],
+    "angle_deg": -137.7333,
+    "half_width_deg": 8.7467,
+    "radii_mm": [
+     42.95,
+     47.0091,
+     49.2114,
+     51.5864,
+     55.5623
+    ],
+    "cells": [
+     {
+      "band": "$2.5$--$25\\%$",
+      "lower": 2.500000000000002,
+      "upper": 13.181818181818173,
+      "width": 10.681818181818171,
+      "label": "10.7",
+      "orientation": "across"
+     },
+     {
+      "band": "$25$--$50\\%$",
+      "lower": 13.181818181818173,
+      "upper": 18.97727272727273,
+      "width": 5.795454545454557,
+      "label": "5.8",
+      "orientation": "across"
+     },
+     {
+      "band": "$50$--$75\\%$",
+      "lower": 18.97727272727273,
+      "upper": 25.22727272727273,
+      "width": 6.25,
+      "label": "6.2",
+      "orientation": "across"
+     },
+     {
+      "band": "$75$--$97.5\\%$",
+      "lower": 25.22727272727273,
+      "upper": 35.69034090909086,
+      "width": 10.463068181818127,
+      "label": "10.5",
+      "orientation": "across"
+     }
+    ]
+   },
+   {
+    "group": 3,
+    "label": "2nd",
+    "flag": true,
+    "q": [
+     14.880952380952383,
+     30.357142857142854,
+     37.64880952380952,
+     44.642857142857146,
+     57.14285714285714
+    ],
+    "angle_deg": -159.6,
+    "half_width_deg": 8.7467,
+    "radii_mm": [
+     47.6548,
+     53.5357,
+     56.3065,
+     58.9643,
+     63.7143
+    ],
+    "cells": [
+     {
+      "band": "$2.5$--$25\\%$",
+      "lower": 14.880952380952383,
+      "upper": 30.357142857142854,
+      "width": 15.476190476190471,
+      "label": "15.5",
+      "orientation": "across"
+     },
+     {
+      "band": "$25$--$50\\%$",
+      "lower": 30.357142857142854,
+      "upper": 37.64880952380952,
+      "width": 7.291666666666664,
+      "label": "7.3",
+      "orientation": "across"
+     },
+     {
+      "band": "$50$--$75\\%$",
+      "lower": 37.64880952380952,
+      "upper": 44.642857142857146,
+      "width": 6.9940476190476275,
+      "label": "7.0",
+      "orientation": "across"
+     },
+     {
+      "band": "$75$--$97.5\\%$",
+      "lower": 44.642857142857146,
+      "upper": 57.14285714285714,
+      "width": 12.499999999999993,
+      "label": "12.5",
+      "orientation": "across"
+     }
+    ]
+   },
+   {
+    "group": 3,
+    "label": "3rd",
+    "flag": true,
+    "q": [
+     -1.096033402922758,
+     17.240779401530972,
+     26.40918580375783,
+     35.99512874043146,
+     52.4582463465553
+    ],
+    "angle_deg": -181.4667,
+    "half_width_deg": 8.7467,
+    "radii_mm": [
+     41.5835,
+     48.5515,
+     52.0355,
+     55.6781,
+     61.9341
+    ],
+    "cells": [
+     {
+      "band": "$2.5$--$25\\%$",
+      "lower": -1.096033402922758,
+      "upper": 17.240779401530972,
+      "width": 18.33681280445373,
+      "label": "18.3",
+      "orientation": "along"
+     },
+     {
+      "band": "$25$--$50\\%$",
+      "lower": 17.240779401530972,
+      "upper": 26.40918580375783,
+      "width": 9.168406402226857,
+      "label": "9.2",
+      "orientation": "along"
+     },
+     {
+      "band": "$50$--$75\\%$",
+      "lower": 26.40918580375783,
+      "upper": 35.99512874043146,
+      "width": 9.585942936673632,
+      "label": "9.6",
+      "orientation": "along"
+     },
+     {
+      "band": "$75$--$97.5\\%$",
+      "lower": 35.99512874043146,
+      "upper": 52.4582463465553,
+      "width": 16.463117606123838,
+      "label": "16.5",
+      "orientation": "along"
+     }
+    ]
+   },
+   {
+    "group": 4,
+    "label": "1st",
+    "flag": false,
+    "q": [
+     -2.2139879573876753,
+     6.428902269569237,
+     11.153311718388137,
+     15.85919407132932,
+     23.32584529874942
+    ],
+    "angle_deg": -207.3333,
+    "half_width_deg": 8.7467,
+    "radii_mm": [
+     41.1587,
+     44.443,
+     46.2383,
+     48.0265,
+     50.8638
+    ],
+    "cells": [
+     {
+      "band": "$2.5$--$25\\%$",
+      "lower": -2.2139879573876753,
+      "upper": 6.428902269569237,
+      "width": 8.642890226956911,
+      "label": "8.6",
+      "orientation": "across"
+     },
+     {
+      "band": "$25$--$50\\%$",
+      "lower": 6.428902269569237,
+      "upper": 11.153311718388137,
+      "width": 4.7244094488189,
+      "label": null,
+      "orientation": null
+     },
+     {
+      "band": "$50$--$75\\%$",
+      "lower": 11.153311718388137,
+      "upper": 15.85919407132932,
+      "width": 4.705882352941183,
+      "label": null,
+      "orientation": null
+     },
+     {
+      "band": "$75$--$97.5\\%$",
+      "lower": 15.85919407132932,
+      "upper": 23.32584529874942,
+      "width": 7.466651227420101,
+      "label": "7.5",
+      "orientation": "across"
+     }
+    ]
+   },
+   {
+    "group": 4,
+    "label": "2nd",
+    "flag": true,
+    "q": [
+     -18.374282639885223,
+     -1.7216642754662836,
+     6.814921090387371,
+     15.315638450502156,
+     30.348816355810595
+    ],
+    "angle_deg": -229.2,
+    "half_width_deg": 8.7467,
+    "radii_mm": [
+     35.0178,
+     41.3458,
+     44.5897,
+     47.8199,
+     53.5326
+    ],
+    "cells": [
+     {
+      "band": "$2.5$--$25\\%$",
+      "lower": -18.374282639885223,
+      "upper": -1.7216642754662836,
+      "width": 16.652618364418938,
+      "label": "16.7",
+      "orientation": "across"
+     },
+     {
+      "band": "$25$--$50\\%$",
+      "lower": -1.7216642754662836,
+      "upper": 6.814921090387371,
+      "width": 8.536585365853655,
+      "label": "8.5",
+      "orientation": "across"
+     },
+     {
+      "band": "$50$--$75\\%$",
+      "lower": 6.814921090387371,
+      "upper": 15.315638450502156,
+      "width": 8.500717360114784,
+      "label": "8.5",
+      "orientation": "across"
+     },
+     {
+      "band": "$75$--$97.5\\%$",
+      "lower": 15.315638450502156,
+      "upper": 30.348816355810595,
+      "width": 15.033177905308438,
+      "label": "15.0",
+      "orientation": "across"
+     }
+    ]
+   },
+   {
+    "group": 4,
+    "label": "3rd",
+    "flag": false,
+    "q": [
+     6.959824877671904,
+     14.636449480642113,
+     18.714052708386987,
+     22.976221134861362,
+     30.92325521503991
+    ],
+    "angle_deg": -251.0667,
+    "half_width_deg": 8.7467,
+    "radii_mm": [
+     44.6447,
+     47.5619,
+     49.1113,
+     50.731,
+     53.7508
+    ],
+    "cells": [
+     {
+      "band": "$2.5$--$25\\%$",
+      "lower": 6.959824877671904,
+      "upper": 14.636449480642113,
+      "width": 7.676624602970209,
+      "label": "7.7",
+      "orientation": "across"
+     },
+     {
+      "band": "$25$--$50\\%$",
+      "lower": 14.636449480642113,
+      "upper": 18.714052708386987,
+      "width": 4.0776032277448735,
+      "label": null,
+      "orientation": null
+     },
+     {
+      "band": "$50$--$75\\%$",
+      "lower": 18.714052708386987,
+      "upper": 22.976221134861362,
+      "width": 4.262168426474375,
+      "label": null,
+      "orientation": null
+     },
+     {
+      "band": "$75$--$97.5\\%$",
+      "lower": 22.976221134861362,
+      "upper": 30.92325521503991,
+      "width": 7.947034080178547,
+      "label": "7.9",
+      "orientation": "across"
+     }
+    ]
+   }
+  ],
+  "geometry": {
+   "centre_mm": [
+    91.5,
+    85.0
+   ],
+   "zero_radius_mm": 42.0,
+   "mm_per_decade": 10.0,
+   "signed_log_c": null,
+   "mm_per_unit": 0.38,
+   "radius_rule": "R0 + k*x",
+   "gap_top_deg": 16.0,
+   "gap_group_deg": 4.0,
+   "bar_fraction": 0.8,
+   "band_label_pt": 5.0,
+   "slot_deg": 21.8667
+  },
+  "unlabelled": [
+   [
+    "1st",
+    "$25$--$50\\%$"
+   ],
+   [
+    "1st",
+    "$50$--$75\\%$"
+   ],
+   [
+    "2nd",
+    "$25$--$50\\%$"
+   ],
+   [
+    "2nd",
+    "$50$--$75\\%$"
+   ],
+   [
+    "3rd",
+    "$25$--$50\\%$"
+   ],
+   [
+    "3rd",
+    "$50$--$75\\%$"
+   ],
+   [
+    "2nd",
+    "$2.5$--$25\\%$"
+   ],
+   [
+    "2nd",
+    "$25$--$50\\%$"
+   ],
+   [
+    "2nd",
+    "$50$--$75\\%$"
+   ],
+   [
+    "2nd",
+    "$75$--$97.5\\%$"
+   ],
+   [
+    "3rd",
+    "$25$--$50\\%$"
+   ],
+   [
+    "3rd",
+    "$50$--$75\\%$"
+   ],
+   [
+    "1st",
+    "$25$--$50\\%$"
+   ],
+   [
+    "1st",
+    "$50$--$75\\%$"
+   ],
+   [
+    "2nd",
+    "$25$--$50\\%$"
+   ],
+   [
+    "3rd",
+    "$2.5$--$25\\%$"
+   ],
+   [
+    "3rd",
+    "$25$--$50\\%$"
+   ],
+   [
+    "3rd",
+    "$50$--$75\\%$"
+   ],
+   [
+    "1st",
+    "$25$--$50\\%$"
+   ],
+   [
+    "1st",
+    "$50$--$75\\%$"
+   ],
+   [
+    "3rd",
+    "$25$--$50\\%$"
+   ],
+   [
+    "3rd",
+    "$50$--$75\\%$"
+   ]
+  ]
+ },
+ "rows": [
+  {
+   "group": "Female $-$ male",
+   "cls": 1,
+   "n1": 94,
+   "n0": 122,
+   "est": 59.923264736658524,
+   "q": [
+    50.99407045692361,
+    56.644576212068365,
+    59.923264736658524,
+    63.28915242413673,
+    68.93965817928148
+   ],
+   "flag": false
+  },
+  {
+   "group": "Female $-$ male",
+   "cls": 2,
+   "n1": 76,
+   "n0": 108,
+   "est": 76.36452241715399,
+   "q": [
+    67.10526315789474,
+    73.19688109161794,
+    76.36452241715399,
+    79.31286549707602,
+    85.08771929824562
+   ],
+   "flag": false
+  },
+  {
+   "group": "Female $-$ male",
+   "cls": 3,
+   "n1": 144,
+   "n0": 347,
+   "est": 36.455331412103746,
+   "q": [
+    27.663704771053478,
+    33.33733589497279,
+    36.42931476144733,
+    39.59684197886648,
+    45.31430115273775
+   ],
+   "flag": false
+  },
+  {
+   "group": "Child $-$ adult",
+   "cls": 1,
+   "n1": 6,
+   "n0": 180,
+   "est": 18.333333333333336,
+   "q": [
+    -16.666666666666664,
+    5.5555555555555465,
+    18.88888888888889,
+    32.77777777777777,
+    39.44444444444445
+   ],
+   "flag": true
+  },
+  {
+   "group": "Child $-$ adult",
+   "cls": 2,
+   "n1": 19,
+   "n0": 154,
+   "est": 58.44155844155844,
+   "q": [
+    51.28246753246753,
+    55.84415584415585,
+    58.44155844155844,
+    61.038961038961034,
+    65.5844155844156
+   ],
+   "flag": true
+  },
+  {
+   "group": "Child $-$ adult",
+   "cls": 3,
+   "n1": 58,
+   "n0": 297,
+   "est": 22.901428073841863,
+   "q": [
+    10.118425635667014,
+    18.69847904330663,
+    23.2381284105422,
+    27.992569371879718,
+    36.94995936375246
+   ],
+   "flag": false
+  },
+  {
+   "group": "With family $-$ alone",
+   "cls": 1,
+   "n1": 107,
+   "n0": 109,
+   "est": 19.68618708737031,
+   "q": [
+    7.622395610048871,
+    15.116179370659344,
+    19.66903884077853,
+    24.273343050673063,
+    31.75040727085655
+   ],
+   "flag": false
+  },
+  {
+   "group": "With family $-$ alone",
+   "cls": 2,
+   "n1": 80,
+   "n0": 104,
+   "est": 29.13461538461538,
+   "q": [
+    15.093749999999996,
+    24.326923076923073,
+    28.846153846153843,
+    34.13461538461539,
+    43.27644230769227
+   ],
+   "flag": false
+  },
+  {
+   "group": "With family $-$ alone",
+   "cls": 3,
+   "n1": 167,
+   "n0": 324,
+   "est": 8.643823464182743,
+   "q": [
+    0.43399312486138497,
+    5.594366821911731,
+    8.316699933466404,
+    11.38463813114512,
+    16.924345752938553
+   ],
+   "flag": false
+  },
+  {
+   "group": "Cabin recorded $-$ not",
+   "cls": 1,
+   "n1": 176,
+   "n0": 40,
+   "est": 18.97727272727273,
+   "q": [
+    2.500000000000002,
+    13.181818181818173,
+    18.97727272727273,
+    25.22727272727273,
+    35.69034090909086
+   ],
+   "flag": false
+  },
+  {
+   "group": "Cabin recorded $-$ not",
+   "cls": 2,
+   "n1": 16,
+   "n0": 168,
+   "est": 37.202380952380956,
+   "q": [
+    14.880952380952383,
+    30.357142857142854,
+    37.64880952380952,
+    44.642857142857146,
+    57.14285714285714
+   ],
+   "flag": true
+  },
+  {
+   "group": "Cabin recorded $-$ not",
+   "cls": 3,
+   "n1": 12,
+   "n0": 479,
+   "est": 26.40918580375783,
+   "q": [
+    -1.096033402922758,
+    17.240779401530972,
+    26.40918580375783,
+    35.99512874043146,
+    52.4582463465553
+   ],
+   "flag": true
+  },
+  {
+   "group": "Cherbourg $-$ Southampton",
+   "cls": 1,
+   "n1": 85,
+   "n0": 127,
+   "est": 11.144048170449283,
+   "q": [
+    -2.2139879573876753,
+    6.428902269569237,
+    11.153311718388137,
+    15.85919407132932,
+    23.32584529874942
+   ],
+   "flag": false
+  },
+  {
+   "group": "Cherbourg $-$ Southampton",
+   "cls": 2,
+   "n1": 17,
+   "n0": 164,
+   "est": 6.599713055954087,
+   "q": [
+    -18.374282639885223,
+    -1.7216642754662836,
+    6.814921090387371,
+    15.315638450502156,
+    30.348816355810595
+   ],
+   "flag": true
+  },
+  {
+   "group": "Cherbourg $-$ Southampton",
+   "cls": 3,
+   "n1": 66,
+   "n0": 353,
+   "est": 18.898617907116492,
+   "q": [
+    6.959824877671904,
+    14.636449480642113,
+    18.714052708386987,
+    22.976221134861362,
+    30.92325521503991
+   ],
+   "flag": false
+  }
+ ]
+}

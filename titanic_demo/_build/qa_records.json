@@ -1,0 +1,181 @@
+[
+  {
+    "figure_id": "titanic_survival_by_group",
+    "package": "titanic_demo/titanic_survival_by_group",
+    "files_present": {
+      "pdf": true,
+      "tiff": true,
+      "png": true,
+      "svg": true,
+      "caption": true
+    },
+    "unexpected_files": [],
+    "pdf_pages": 1,
+    "pdf_mm": [
+      183.0,
+      56.0
+    ],
+    "pdf_images": 0,
+    "pdf_text_chars": 248,
+    "pdf_min_glyph_bp": 4.98,
+    "pdf_glyphs_ge_5pt": true,
+    "pdf_fonts": [
+      "IULFTI+TeXGyreHeros-Regular-Identity-H",
+      "AXIVDL+FiraMath-Regular-Identity-H",
+      "RQWPJG+TeXGyreHeros-Bold-Identity-H"
+    ],
+    "pdf_fonts_all_embedded": true,
+    "pdf_type3_fonts": [],
+    "pdf_fonts_only_latex_set": true,
+    "png_px": [
+      4323,
+      1323
+    ],
+    "png_mode": "RGB",
+    "png_dpi": [
+      600.0,
+      600.0
+    ],
+    "png_compression": "",
+    "png_expected_px_at_min_dpi": [
+      4323,
+      1323
+    ],
+    "png_dpi_effective": 600.0,
+    "png_size_ok": true,
+    "tiff_px": [
+      4323,
+      1323
+    ],
+    "tiff_mode": "RGB",
+    "tiff_dpi": [
+      600.0,
+      600.0
+    ],
+    "tiff_compression": "tiff_lzw",
+    "tiff_expected_px_at_min_dpi": [
+      4323,
+      1323
+    ],
+    "tiff_dpi_effective": 600.0,
+    "tiff_size_ok": true,
+    "png_tiff_identical_pixels": true,
+    "svg_mm": [
+      183.0,
+      56.0
+    ],
+    "svg_text_elements": 69,
+    "svg_paths": 1610,
+    "svg_images": 0,
+    "svg_external_refs": 0,
+    "svg_embedded_fonts": 3,
+    "svg_text_odd_codepoints": 0,
+    "sizes_agree_mm": true,
+    "svg_vs_pdf_frac_px_gt64": 0.002,
+    "ink_frac_pdf": 0.0475,
+    "ink_frac_svg": 0.0476,
+    "svg_render_checked": true,
+    "caption_utf8": true,
+    "caption_chars": 3766,
+    "raster_layers_match": true,
+    "machine_pass": true,
+    "machine_status": "pass",
+    "review_images": [
+      "_qa/titanic_survival_by_group/titanic_survival_by_group__final_size_200dpi.png",
+      "_qa/titanic_survival_by_group/titanic_survival_by_group__zoom600_r0c0.png",
+      "_qa/titanic_survival_by_group/titanic_survival_by_group__zoom600_r0c1.png",
+      "_qa/titanic_survival_by_group/titanic_survival_by_group__zoom600_r1c0.png",
+      "_qa/titanic_survival_by_group/titanic_survival_by_group__zoom600_r1c1.png",
+      "_qa/titanic_survival_by_group/titanic_survival_by_group__png_vs_svg.png"
+    ]
+  },
+  {
+    "figure_id": "titanic_survival_heatmap",
+    "package": "titanic_demo/titanic_survival_heatmap",
+    "files_present": {
+      "pdf": true,
+      "tiff": true,
+      "png": true,
+      "svg": true,
+      "caption": true
+    },
+    "unexpected_files": [],
+    "pdf_pages": 1,
+    "pdf_mm": [
+      89.0,
+      52.0
+    ],
+    "pdf_images": 0,
+    "pdf_text_chars": 205,
+    "pdf_min_glyph_bp": 6.48,
+    "pdf_glyphs_ge_5pt": true,
+    "pdf_fonts": [
+      "TYFFVD+TeXGyreHeros-Regular-Identity-H",
+      "TZRNIO+FiraMath-Regular-Identity-H"
+    ],
+    "pdf_fonts_all_embedded": true,
+    "pdf_type3_fonts": [],
+    "pdf_fonts_only_latex_set": true,
+    "png_px": [
+      2103,
+      1229
+    ],
+    "png_mode": "RGB",
+    "png_dpi": [
+      600.0,
+      600.0
+    ],
+    "png_compression": "",
+    "png_expected_px_at_min_dpi": [
+      2102,
+      1228
+    ],
+    "png_dpi_effective": 600.2,
+    "png_size_ok": true,
+    "tiff_px": [
+      2103,
+      1229
+    ],
+    "tiff_mode": "RGB",
+    "tiff_dpi": [
+      600.0,
+      600.0
+    ],
+    "tiff_compression": "tiff_lzw",
+    "tiff_expected_px_at_min_dpi": [
+      2102,
+      1228
+    ],
+    "tiff_dpi_effective": 600.2,
+    "tiff_size_ok": true,
+    "png_tiff_identical_pixels": true,
+    "svg_mm": [
+      89.0,
+      52.0
+    ],
+    "svg_text_elements": 72,
+    "svg_paths": 552,
+    "svg_images": 0,
+    "svg_external_refs": 0,
+    "svg_embedded_fonts": 2,
+    "svg_text_odd_codepoints": 0,
+    "sizes_agree_mm": true,
+    "svg_vs_pdf_frac_px_gt64": 0.00044,
+    "ink_frac_pdf": 0.5026,
+    "ink_frac_svg": 0.5022,
+    "svg_render_checked": true,
+    "caption_utf8": true,
+    "caption_chars": 1732,
+    "raster_layers_match": true,
+    "machine_pass": true,
+    "machine_status": "pass",
+    "review_images": [
+      "_qa/titanic_survival_heatmap/titanic_survival_heatmap__final_size_200dpi.png",
+      "_qa/titanic_survival_heatmap/titanic_survival_heatmap__zoom600_r0c0.png",
+      "_qa/titanic_survival_heatmap/titanic_survival_heatmap__zoom600_r0c1.png",
+      "_qa/titanic_survival_heatmap/titanic_survival_heatmap__zoom600_r1c0.png",
+      "_qa/titanic_survival_heatmap/titanic_survival_heatmap__zoom600_r1c1.png",
+      "_qa/titanic_survival_heatmap/titanic_survival_heatmap__png_vs_svg.png"
+    ]
+  }
+]

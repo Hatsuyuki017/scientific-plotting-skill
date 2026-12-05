@@ -1,0 +1,283 @@
+{
+ "figure_id": "titanic_survival_heatmap",
+ "created_utc": "2026-12-05T08:40:12Z",
+ "standard": "Krill workspace FIGURE_STANDARD.md (2026-10-10), generalised",
+ "pubfig_version": "1.0.0",
+ "module_sha256": "9875535423a02d69102f98bdcdf58f3209d57ef7b5014be25c227cfc2cf69f25",
+ "backend_chain": "matplotlib PGF backend -> one PGF source -> xelatex (pgfsys-xetex) + xdvipdfmx -> PDF; xelatex (pgfsys-dvisvgm) + dvisvgm --font-format=woff2 -> SVG; PyMuPDF raster of PDF -> PNG/TIFF",
+ "tools": {
+  "engine": "XeTeX 3.141592653-2.6-0.999995 (TeX Live 2023/Debian)",
+  "xdvipdfmx": "This is xdvipdfmx Version 20220710 by the DVIPDFMx project team,",
+  "dvisvgm": "dvisvgm 3.2.1",
+  "matplotlib": "3.11.2",
+  "pymupdf": "2.2",
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39"
+ },
+ "fonts": {
+  "text": "TeX Gyre Heros (Helvetica clone)",
+  "text_files_or_names": {
+   "regular": "texgyreheros-regular.otf",
+   "italic": "texgyreheros-italic.otf",
+   "bold": "texgyreheros-bold.otf",
+   "bolditalic": "texgyreheros-bolditalic.otf"
+  },
+  "math_operators": "Fira Math (FiraMath-Regular.otf)",
+  "degree_ring": "math font's own U+2218",
+  "digits_latin_in_math": "TeX Gyre Heros (Helvetica clone)",
+  "greek_in_math": "TeX Gyre Heros (Helvetica clone)",
+  "fallback_used": true,
+  "notes": "ssty optical variants disabled; math script sizes clamped to >= 5 pt; primes set without extra raise"
+ },
+ "font_probes": [
+  {
+   "math": "Fira Math",
+   "ok": true
+  },
+  {
+   "text": "Arial",
+   "greek_from_text": true,
+   "ok": false
+  },
+  {
+   "text": "Arial",
+   "greek_from_text": false,
+   "ok": false
+  },
+  {
+   "text": "Helvetica",
+   "greek_from_text": true,
+   "ok": false
+  },
+  {
+   "text": "Helvetica",
+   "greek_from_text": false,
+   "ok": false
+  },
+  {
+   "text": "TeX Gyre Heros (Helvetica clone)",
+   "greek_from_text": true,
+   "ok": true
+  }
+ ],
+ "preamble": "\\usepackage{fontspec}\n\\setmainfont{texgyreheros-regular.otf}[ItalicFont={texgyreheros-italic.otf},BoldFont={texgyreheros-bold.otf},BoldItalicFont={texgyreheros-bolditalic.otf}]\n\\setsansfont{texgyreheros-regular.otf}[ItalicFont={texgyreheros-italic.otf},BoldFont={texgyreheros-bold.otf},BoldItalicFont={texgyreheros-bolditalic.otf}]\n\\renewcommand{\\familydefault}{\\sfdefault}\n\\usepackage[warnings-off={mathtools-colon,mathtools-overbracket}]{unicode-math}\n\\setmathfont{FiraMath-Regular.otf}[script-features={},sscript-features={}]\n\\setmathfont{texgyreheros-regular.otf}[range={up/num,up/Latin,up/latin,up/Greek,up/greek}]\n\\setmathfont{texgyreheros-italic.otf}[range={it/Latin,it/latin,it/Greek,it/greek}]\n\\setmathfont{texgyreheros-bold.otf}[range={bfup/num,bfup/Latin,bfup/latin}]\n\\setmathrm{texgyreheros-regular.otf}[ItalicFont={texgyreheros-italic.otf},BoldFont={texgyreheros-bold.otf}]\n\\providecommand{\\mathdefault}[1]{#1}\n\\makeatletter\n\\gdef\\calculate@math@sizes{%\n  \\dimen@\\f@size\\p@\n  \\@tempdimb\\defaultscriptratio\\dimen@\n  \\ifdim\\@tempdimb<5\\p@ \\@tempdimb5\\p@\\fi\n  \\dimen@\\defaultscriptscriptratio\\dimen@\n  \\ifdim\\dimen@<5\\p@ \\dimen@5\\p@\\fi\n  \\expandafter\\xdef\\csname S@\\f@size\\endcsname{%\n    \\gdef\\noexpand\\tf@size{\\f@size}%\n    \\gdef\\noexpand\\sf@size{\\strip@pt\\@tempdimb}%\n    \\gdef\\noexpand\\ssf@size{\\strip@pt\\dimen@}%\n    \\noexpand\\math@fontstrue}}\n\\makeatother\n\\ExplSyntaxOn\n\\cs_gset:Nn \\__um_superscript:n { #1 }\n\\ExplSyntaxOff",
+ "figsize_mm": [
+  89.0,
+  52.0
+ ],
+ "pdf_page_mm": [
+  89.0,
+  52.0
+ ],
+ "raster_px": [
+  2103,
+  1229
+ ],
+ "raster_dpi": 600,
+ "text_objects": [
+  {
+   "text": "$0.53$",
+   "fontsize": 6.5
+  },
+  {
+   "text": "$0.73$",
+   "fontsize": 6.5
+  },
+  {
+   "text": "$0.75$",
+   "fontsize": 6.5
+  },
+  {
+   "text": "$0.71$",
+   "fontsize": 6.5
+  },
+  {
+   "text": "$0.67$",
+   "fontsize": 6.5
+  },
+  {
+   "text": "$0.35$",
+   "fontsize": 6.5
+  },
+  {
+   "text": "$0.53$",
+   "fontsize": 6.5
+  },
+  {
+   "text": "$0.68$",
+   "fontsize": 6.5
+  },
+  {
+   "text": "$0.77$",
+   "fontsize": 6.5
+  },
+  {
+   "text": "$1.00$",
+   "fontsize": 6.5
+  },
+  {
+   "text": "$0.21$",
+   "fontsize": 6.5
+  },
+  {
+   "text": "$0.35$",
+   "fontsize": 6.5
+  },
+  {
+   "text": "$0.43$",
+   "fontsize": 6.5
+  },
+  {
+   "text": "$0.67$",
+   "fontsize": 6.5
+  },
+  {
+   "text": "$0.07$",
+   "fontsize": 6.5
+  },
+  {
+   "text": "Family members aboard, including the passenger",
+   "fontsize": 7.5
+  },
+  {
+   "text": "$1$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$2$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$3$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$4$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$\\geq 5$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Passenger class",
+   "fontsize": 7.5
+  },
+  {
+   "text": "1st",
+   "fontsize": 7.0
+  },
+  {
+   "text": "2nd",
+   "fontsize": 7.0
+  },
+  {
+   "text": "3rd",
+   "fontsize": 7.0
+  },
+  {
+   "text": "Survival proportion",
+   "fontsize": 7.5
+  },
+  {
+   "text": "$\\mathdefault{0.00}$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$\\mathdefault{0.25}$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$\\mathdefault{0.50}$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$\\mathdefault{0.75}$",
+   "fontsize": 7.0
+  },
+  {
+   "text": "$\\mathdefault{1.00}$",
+   "fontsize": 7.0
+  }
+ ],
+ "text_audit": [],
+ "layout_check": {
+  "n_text": 31,
+  "overlaps": [],
+  "outside_canvas": []
+ },
+ "files": {
+  "pdf": {
+   "path": "titanic_demo/titanic_survival_heatmap/titanic_survival_heatmap.pdf",
+   "sha256": "c28b8a8b98c571f5740f60b47d8f768267fa78be9268a3808c7f6a7fc282b6f6"
+  },
+  "svg": {
+   "path": "titanic_demo/titanic_survival_heatmap/titanic_survival_heatmap.svg",
+   "sha256": "c3c5a35a6f00546fd555e2ad84b439486a8a2707dffd820e61603a1a56a856e3"
+  },
+  "png": {
+   "path": "titanic_demo/titanic_survival_heatmap/titanic_survival_heatmap.png",
+   "sha256": "1c736e57be2a6be1810c4255d3ed2168ba90853fb99a4b574450022888fe4aef"
+  },
+  "tiff": {
+   "path": "titanic_demo/titanic_survival_heatmap/titanic_survival_heatmap.tiff",
+   "sha256": "42eab7ab0289d61c3663e71129ec793b8fbbdd3c850f64138a49f2f96cb836d8"
+  }
+ },
+ "caption_sha256": "44b4780ddb880199d2750b0c4e105ef627a84924c19540823976a368487b6bdc",
+ "commands": [
+  {
+   "cmd": [
+    "xelatex",
+    "-no-pdf",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "titanic_survival_heatmap_pdf.tex"
+   ],
+   "returncode": 0,
+   "stdout_tail": "e fontspec Warning: Font \"texgyreheros-bold\" does not contain requested\n(fontspec)                Script \"Math\".\n\n\nPackage fontspec Warning: OpenType feature 'Style=MathScript' (ssty) not\n(fontspec)                available for font 'texgyreheros-bold' with script\n(fontspec)                'CustomDefault' and language 'Default'.\n\n\nPackage fontspec Warning: OpenType feature 'Style=MathScriptScript' (ssty) not\n(fontspec)                available for font 'texgyreheros-bold' with script\n(fontspec)                'CustomDefault' and language 'Default'.\n\n(./titanic_survival_heatmap_pdf.aux) (./titanic_survival_heatmap.pgf) [1]\n(./titanic_survival_heatmap_pdf.aux) )\nOutput written on titanic_survival_heatmap_pdf.xdv (1 page, 133444 bytes).\nTranscript written on titanic_survival_heatmap_pdf.log.\n",
+   "stderr_tail": ""
+  },
+  {
+   "cmd": [
+    "xdvipdfmx",
+    "-q",
+    "-o",
+    "titanic_survival_heatmap.pdf",
+    "titanic_survival_heatmap_pdf.xdv"
+   ],
+   "returncode": 0,
+   "stdout_tail": "",
+   "stderr_tail": ""
+  },
+  {
+   "cmd": [
+    "xelatex",
+    "-no-pdf",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "titanic_survival_heatmap_svg.tex"
+   ],
+   "returncode": 0,
+   "stdout_tail": "pec Warning: Font \"texgyreheros-bold\" does not contain requested\n(fontspec)                Script \"Math\".\n\n\nPackage fontspec Warning: OpenType feature 'Style=MathScript' (ssty) not\n(fontspec)                available for font 'texgyreheros-bold' with script\n(fontspec)                'CustomDefault' and language 'Default'.\n\n\nPackage fontspec Warning: OpenType feature 'Style=MathScriptScript' (ssty) not\n(fontspec)                available for font 'texgyreheros-bold' with script\n(fontspec)                'CustomDefault' and language 'Default'.\n\n(./titanic_survival_heatmap_svg.aux) (./titanic_survival_heatmap_svgsrc.pgf)\n[1] (./titanic_survival_heatmap_svg.aux) )\nOutput written on titanic_survival_heatmap_svg.xdv (1 page, 245688 bytes).\nTranscript written on titanic_survival_heatmap_svg.log.\n",
+   "stderr_tail": ""
+  },
+  {
+   "cmd": [
+    "dvisvgm",
+    "--font-format=woff2",
+    "--exact-bbox",
+    "--bbox=papersize",
+    "-o",
+    "titanic_survival_heatmap.svg",
+    "titanic_survival_heatmap_svg.xdv"
+   ],
+   "returncode": 0,
+   "stdout_tail": "",
+   "stderr_tail": "pre-processing DVI file (format version 7)\nprocessing page 1\n  graphic size: 253.2295pt x 147.95412pt (88.99999mm x 51.999926mm)\nCompressed 702 to 402.\nCompressed 2994 to 2138.\n  output written to titanic_survival_heatmap.svg\n1 of 1 page converted in 0.060535 seconds\n"
+  }
+ ],
+ "source_tables": [
+  "source_class_family.csv"
+ ]
+}

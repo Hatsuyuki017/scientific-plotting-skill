@@ -1,0 +1,362 @@
+[
+  {
+    "figure_id": "titanic_violin_bootstrap",
+    "package": "titanic_templates/titanic_violin_bootstrap",
+    "files_present": {
+      "pdf": true,
+      "tiff": true,
+      "png": true,
+      "svg": true,
+      "caption": true
+    },
+    "unexpected_files": [],
+    "pdf_pages": 1,
+    "pdf_mm": [
+      183.0,
+      71.0
+    ],
+    "pdf_images": 0,
+    "pdf_text_chars": 157,
+    "pdf_min_glyph_bp": 6.97,
+    "pdf_glyphs_ge_5pt": true,
+    "pdf_fonts": [
+      "OXEMZB+TeXGyreHeros-Regular-Identity-H",
+      "KZPOWX+FiraMath-Regular-Identity-H",
+      "WJLLTZ+TeXGyreHeros-Bold-Identity-H"
+    ],
+    "pdf_fonts_all_embedded": true,
+    "pdf_type3_fonts": [],
+    "pdf_fonts_only_latex_set": true,
+    "png_px": [
+      4323,
+      1678
+    ],
+    "png_mode": "RGB",
+    "png_dpi": [
+      600.0,
+      600.0
+    ],
+    "png_compression": "",
+    "png_expected_px_at_min_dpi": [
+      4323,
+      1677
+    ],
+    "png_dpi_effective": 600.0,
+    "png_size_ok": true,
+    "tiff_px": [
+      4323,
+      1678
+    ],
+    "tiff_mode": "RGB",
+    "tiff_dpi": [
+      600.0,
+      600.0
+    ],
+    "tiff_compression": "tiff_lzw",
+    "tiff_expected_px_at_min_dpi": [
+      4323,
+      1677
+    ],
+    "tiff_dpi_effective": 600.0,
+    "tiff_size_ok": true,
+    "png_tiff_identical_pixels": true,
+    "svg_mm": [
+      183.0,
+      71.0
+    ],
+    "svg_text_elements": 42,
+    "svg_paths": 146,
+    "svg_images": 0,
+    "svg_external_refs": 0,
+    "svg_embedded_fonts": 3,
+    "svg_text_odd_codepoints": 0,
+    "sizes_agree_mm": true,
+    "svg_vs_pdf_frac_px_gt64": 0.00165,
+    "ink_frac_pdf": 0.043,
+    "ink_frac_svg": 0.0361,
+    "svg_render_checked": true,
+    "caption_utf8": true,
+    "caption_chars": 3750,
+    "raster_layers_match": true,
+    "machine_pass": true,
+    "machine_status": "pass",
+    "review_images": [
+      "_qa/titanic_violin_bootstrap/titanic_violin_bootstrap__final_size_200dpi.png",
+      "_qa/titanic_violin_bootstrap/titanic_violin_bootstrap__zoom600_r0c0.png",
+      "_qa/titanic_violin_bootstrap/titanic_violin_bootstrap__zoom600_r0c1.png",
+      "_qa/titanic_violin_bootstrap/titanic_violin_bootstrap__zoom600_r1c0.png",
+      "_qa/titanic_violin_bootstrap/titanic_violin_bootstrap__zoom600_r1c1.png",
+      "_qa/titanic_violin_bootstrap/titanic_violin_bootstrap__png_vs_svg.png"
+    ]
+  },
+  {
+    "figure_id": "titanic_ring_contrasts",
+    "package": "titanic_templates/titanic_ring_contrasts",
+    "files_present": {
+      "pdf": true,
+      "tiff": true,
+      "png": true,
+      "svg": true,
+      "caption": true
+    },
+    "unexpected_files": [],
+    "pdf_pages": 1,
+    "pdf_mm": [
+      183.0,
+      163.0
+    ],
+    "pdf_images": 0,
+    "pdf_text_chars": 414,
+    "pdf_min_glyph_bp": 4.98,
+    "pdf_glyphs_ge_5pt": true,
+    "pdf_fonts": [
+      "JEWXJR+TeXGyreHeros-Regular-Identity-H",
+      "JCVIUU+FiraMath-Regular-Identity-H"
+    ],
+    "pdf_fonts_all_embedded": true,
+    "pdf_type3_fonts": [],
+    "pdf_fonts_only_latex_set": true,
+    "png_px": [
+      4323,
+      3851
+    ],
+    "png_mode": "RGB",
+    "png_dpi": [
+      600.0,
+      600.0
+    ],
+    "png_compression": "",
+    "png_expected_px_at_min_dpi": [
+      4323,
+      3850
+    ],
+    "png_dpi_effective": 600.0,
+    "png_size_ok": true,
+    "tiff_px": [
+      4323,
+      3851
+    ],
+    "tiff_mode": "RGB",
+    "tiff_dpi": [
+      600.0,
+      600.0
+    ],
+    "tiff_compression": "tiff_lzw",
+    "tiff_expected_px_at_min_dpi": [
+      4323,
+      3850
+    ],
+    "tiff_dpi_effective": 600.0,
+    "tiff_size_ok": true,
+    "png_tiff_identical_pixels": true,
+    "svg_mm": [
+      183.0,
+      163.0
+    ],
+    "svg_text_elements": 179,
+    "svg_paths": 203,
+    "svg_images": 0,
+    "svg_external_refs": 0,
+    "svg_embedded_fonts": 2,
+    "svg_text_odd_codepoints": 0,
+    "sizes_agree_mm": true,
+    "svg_vs_pdf_frac_px_gt64": 4e-05,
+    "ink_frac_pdf": 0.0897,
+    "ink_frac_svg": 0.0902,
+    "svg_render_checked": true,
+    "caption_utf8": true,
+    "caption_chars": 5479,
+    "raster_layers_match": true,
+    "machine_pass": true,
+    "machine_status": "pass",
+    "review_images": [
+      "_qa/titanic_ring_contrasts/titanic_ring_contrasts__final_size_200dpi.png",
+      "_qa/titanic_ring_contrasts/titanic_ring_contrasts__zoom600_r0c0.png",
+      "_qa/titanic_ring_contrasts/titanic_ring_contrasts__zoom600_r0c1.png",
+      "_qa/titanic_ring_contrasts/titanic_ring_contrasts__zoom600_r1c0.png",
+      "_qa/titanic_ring_contrasts/titanic_ring_contrasts__zoom600_r1c1.png",
+      "_qa/titanic_ring_contrasts/titanic_ring_contrasts__png_vs_svg.png"
+    ]
+  },
+  {
+    "figure_id": "titanic_partial_effects",
+    "package": "titanic_templates/titanic_partial_effects",
+    "files_present": {
+      "pdf": true,
+      "tiff": true,
+      "png": true,
+      "svg": true,
+      "caption": true
+    },
+    "unexpected_files": [],
+    "pdf_pages": 1,
+    "pdf_mm": [
+      183.0,
+      70.83
+    ],
+    "pdf_images": 0,
+    "pdf_text_chars": 210,
+    "pdf_min_glyph_bp": 5.23,
+    "pdf_glyphs_ge_5pt": true,
+    "pdf_fonts": [
+      "QJJXCZ+TeXGyreHeros-Regular-Identity-H",
+      "XXXMNF+FiraMath-Regular-Identity-H",
+      "DITSXY+TeXGyreHeros-Bold-Identity-H"
+    ],
+    "pdf_fonts_all_embedded": true,
+    "pdf_type3_fonts": [],
+    "pdf_fonts_only_latex_set": true,
+    "png_px": [
+      4323,
+      1674
+    ],
+    "png_mode": "RGB",
+    "png_dpi": [
+      600.0,
+      600.0
+    ],
+    "png_compression": "",
+    "png_expected_px_at_min_dpi": [
+      4323,
+      1673
+    ],
+    "png_dpi_effective": 600.0,
+    "png_size_ok": true,
+    "tiff_px": [
+      4323,
+      1674
+    ],
+    "tiff_mode": "RGB",
+    "tiff_dpi": [
+      600.0,
+      600.0
+    ],
+    "tiff_compression": "tiff_lzw",
+    "tiff_expected_px_at_min_dpi": [
+      4323,
+      1673
+    ],
+    "tiff_dpi_effective": 600.0,
+    "tiff_size_ok": true,
+    "png_tiff_identical_pixels": true,
+    "svg_mm": [
+      183.0,
+      70.83
+    ],
+    "svg_text_elements": 74,
+    "svg_paths": 213,
+    "svg_images": 0,
+    "svg_external_refs": 0,
+    "svg_embedded_fonts": 3,
+    "svg_text_odd_codepoints": 0,
+    "sizes_agree_mm": true,
+    "svg_vs_pdf_frac_px_gt64": 0.00093,
+    "ink_frac_pdf": 0.0536,
+    "ink_frac_svg": 0.0543,
+    "svg_render_checked": true,
+    "caption_utf8": true,
+    "caption_chars": 3276,
+    "raster_layers_match": true,
+    "machine_pass": true,
+    "machine_status": "pass",
+    "review_images": [
+      "_qa/titanic_partial_effects/titanic_partial_effects__final_size_200dpi.png",
+      "_qa/titanic_partial_effects/titanic_partial_effects__zoom600_r0c0.png",
+      "_qa/titanic_partial_effects/titanic_partial_effects__zoom600_r0c1.png",
+      "_qa/titanic_partial_effects/titanic_partial_effects__zoom600_r1c0.png",
+      "_qa/titanic_partial_effects/titanic_partial_effects__zoom600_r1c1.png",
+      "_qa/titanic_partial_effects/titanic_partial_effects__png_vs_svg.png"
+    ]
+  },
+  {
+    "figure_id": "titanic_corr_matrix",
+    "package": "titanic_templates/titanic_corr_matrix",
+    "files_present": {
+      "pdf": true,
+      "tiff": true,
+      "png": true,
+      "svg": true,
+      "caption": true
+    },
+    "unexpected_files": [],
+    "pdf_pages": 1,
+    "pdf_mm": [
+      183.0,
+      153.1
+    ],
+    "pdf_images": 0,
+    "pdf_text_chars": 892,
+    "pdf_min_glyph_bp": 6.97,
+    "pdf_glyphs_ge_5pt": true,
+    "pdf_fonts": [
+      "LMYRGS+TeXGyreHeros-Regular-Identity-H",
+      "KCJKZY+TeXGyreHeros-Bold-Identity-H",
+      "SWGIJC+FiraMath-Regular-Identity-H",
+      "TXRIGM+TeXGyreHeros-Italic-Identity-H"
+    ],
+    "pdf_fonts_all_embedded": true,
+    "pdf_type3_fonts": [],
+    "pdf_fonts_only_latex_set": true,
+    "png_px": [
+      4323,
+      3617
+    ],
+    "png_mode": "RGB",
+    "png_dpi": [
+      600.0,
+      600.0
+    ],
+    "png_compression": "",
+    "png_expected_px_at_min_dpi": [
+      4323,
+      3617
+    ],
+    "png_dpi_effective": 600.0,
+    "png_size_ok": true,
+    "tiff_px": [
+      4323,
+      3617
+    ],
+    "tiff_mode": "RGB",
+    "tiff_dpi": [
+      600.0,
+      600.0
+    ],
+    "tiff_compression": "tiff_lzw",
+    "tiff_expected_px_at_min_dpi": [
+      4323,
+      3617
+    ],
+    "tiff_dpi_effective": 600.0,
+    "tiff_size_ok": true,
+    "png_tiff_identical_pixels": true,
+    "svg_mm": [
+      183.0,
+      153.1
+    ],
+    "svg_text_elements": 190,
+    "svg_paths": 1235,
+    "svg_images": 0,
+    "svg_external_refs": 0,
+    "svg_embedded_fonts": 4,
+    "svg_text_odd_codepoints": 0,
+    "sizes_agree_mm": true,
+    "svg_vs_pdf_frac_px_gt64": 0.00183,
+    "ink_frac_pdf": 0.0801,
+    "ink_frac_svg": 0.0807,
+    "svg_render_checked": true,
+    "caption_utf8": true,
+    "caption_chars": 4553,
+    "raster_layers_match": true,
+    "machine_pass": true,
+    "machine_status": "pass",
+    "review_images": [
+      "_qa/titanic_corr_matrix/titanic_corr_matrix__final_size_200dpi.png",
+      "_qa/titanic_corr_matrix/titanic_corr_matrix__zoom600_r0c0.png",
+      "_qa/titanic_corr_matrix/titanic_corr_matrix__zoom600_r0c1.png",
+      "_qa/titanic_corr_matrix/titanic_corr_matrix__zoom600_r1c0.png",
+      "_qa/titanic_corr_matrix/titanic_corr_matrix__zoom600_r1c1.png",
+      "_qa/titanic_corr_matrix/titanic_corr_matrix__png_vs_svg.png"
+    ]
+  }
+]
